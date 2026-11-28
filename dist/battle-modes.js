@@ -1,9 +1,10 @@
-import {trainerTeams} from './trainer-rosters.js?v=32';
-import {TRAINER_PRESETS} from './trainer-duel.js?v=32';
-import {REGIONS, STARTER_LINES, LEGENDARY_IDS, EVOLUTION_CHAINS, CURATED_SPECIES, resolveSpeciesData} from './species-db.js?v=32';
-import {createFighter, chooseAttack, title} from './engine.js?v=32';
+import {TRAINERS, YOUTUBER_BRACKET_IDS, trainerTeams} from './trainer-rosters.js?v=116';
+import {TRAINER_PRESETS} from './trainer-duel.js?v=116';
+import {REGIONS, STARTER_LINES, LEGENDARY_IDS, EVOLUTION_CHAINS, CURATED_SPECIES, resolveSpeciesData} from './species-db.js?v=116';
+import {createFighter, chooseAttack, title} from './engine.js?v=116';
 
 export const MODE_CATALOG = {
+ 'pokemon-duel':{label:'Pokémon Duel (1v1)',badge:'1 VS 1 · 1,000 HP',description:'Choose two Pokémon for a continuous cinematic duel. 1,000 HP each, full move effects, roaming footwork and a Pokémon VS intro with no trainers.'},
   'trainer-duel': {label:'Trainer Duel (6v6)',badge:'6 VS 6 · TRAINER DUEL',description:'Choose regional Ash teams, rivals and champions, or edit any six-Pokémon team. Continuous close-range exchanges, circling footwork, opponent-facing sprites, cinematic tracking camera, and replacements after each faint.',matchups:TRAINER_PRESETS},
   'classic': {
     label: 'Classic (3v3)',
@@ -202,6 +203,17 @@ export const FUTURE_FORMS = {
 
 export const DEFAULT_SAVED_PRESETS = [
   {
+    name: 'Jaiden vs Alpharad — YouTuber Quarterfinal',
+    mode: 'trainer-duel',
+    matchup: 'jaiden-alpharad',
+    trainers: ['jaiden', 'alpharad'],
+    format: 'simultaneous',
+    rules: 'natural',
+    anime: {referenceDuel: true, depth: true, tag: false, replay: false, showcase: 'off'},
+    teams: [[257,277,68,356,365,310],[3,82,95,110,97,62]],
+    titles: ['JAIDEN','ALPHARAD']
+  },
+  {
     name: 'Kanto vs Hoenn — Final Starters',
     mode: 'starter-showdown',
     matchup: 'kanto-vs-hoenn',
@@ -322,6 +334,7 @@ export function build50Challengers(variant = 'all-stars-50', rng = Math.random, 
 }
 
 export function buildMatchupTeams(config, rng = Math.random) {
+ if(config.mode==='pokemon-duel')return {teams:[[6],[9]],titles:['CHARIZARD','BLASTOISE']};
   const {
     mode = 'classic',
     matchup = '',
@@ -468,7 +481,12 @@ const TOURNAMENT_ENTRANTS = [
 export function createTournament(size = 8, theme = 'all', rng = Math.random) {
   const count = size === 16 ? 16 : 8;
   let pool = [...TOURNAMENT_ENTRANTS];
-  if (theme === 'starters') {
+  if (theme === 'youtubers') {
+    pool = [
+      ...YOUTUBER_BRACKET_IDS.map(id => { const t = TRAINERS.find(x => x.id === id); return {name: t.name, trainerId: t.id, art: t.art, ids: [...t.team]}; }),
+      ...TRAINERS.filter(t => !YOUTUBER_BRACKET_IDS.includes(t.id)).slice(0, 8).map(t => ({name: t.name, trainerId: t.id, art: t.art, ids: [...t.team]}))
+    ];
+  } else if (theme === 'starters') {
     pool = [
       ...Object.entries(STARTER_LINES).map(([r, l]) => ({name:`${r.toUpperCase()} STARTERS`, ids:[l.grass[2], l.fire[2], l.water[2]]})),
       ...Object.entries(STARTER_LINES).map(([r, l]) => ({name:`${r.toUpperCase()} FIRSTS`, ids:[l.grass[0], l.fire[0], l.water[0]]}))

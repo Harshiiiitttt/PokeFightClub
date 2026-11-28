@@ -1,0 +1,9 @@
+{
+  "source": "https://github.com/pret/pokeemerald/tree/master/data/tilesets/primary/general",
+  "files": [
+    "tiles.png",
+    "metatiles.bin",
+    "palettes/00.pal through 15.pal"
+  ],
+  "changes": "Decoded native metatiles, removed background colors for props, arena-specific ground palettes and foliage palette variants. No AI-generated imagery."
+}

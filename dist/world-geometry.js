@@ -1,0 +1,2 @@
+export const WORLD_MARGIN=160;
+export const EXTENDED_WORLD={left:-WORLD_MARGIN,right:540+WORLD_MARGIN,top:-WORLD_MARGIN,bottom:960+WORLD_MARGIN};

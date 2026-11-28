@@ -1,0 +1,13 @@
+Rocks (Rework) — patvanmackelberg & Jordan Irwin (AntumDeluge)
+https://opengameart.org/content/rocks-rework
+License: CC0 1.0
+
+Crater Noise Texture — Screaming Brain Studios
+https://opengameart.org/content/noise-texture-pack-craters-1-256x256png
+License: CC0 1.0
+
+Runtime crops, floor-palette tinting, crater geometry and fragment motion are implemented by this app.
+
+Crater basin and rubble masks: Kenney, Tower Defense (Top-Down), CC0.
+https://kenney.nl/assets/tower-defense-top-down
+Granular floor tinting, edge distortion, and small rock fragments added in code.

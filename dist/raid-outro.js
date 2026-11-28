@@ -1,7 +1,7 @@
-import {applyFormArt} from './form-art.js?v=32';
-import {endBeamStruggle} from './beam-struggle.js?v=32';
+import {applyFormArt} from './form-art.js?v=116';
+import {endBeamStruggle} from './beam-struggle.js?v=116';
 export const OUTRO_STEPS=[['impact',100],['collapse',1200],['silence',800],['pose',2200],['title',700],['hold',2000]];
-export async function playRaidOutro({view,audio,fighters,winner,name,wait,valid}){
+export async function playRaidOutro({view,audio,fighters,winner,name,wait,valid,reveal=null}){
  const boss=fighters.find(p=>p.isBoss),survivors=fighters.filter(p=>p.team===winner&&p.hp>0),heroes=[...survivors].sort((a,b)=>a.slot-b.slot).slice(0,3),bossWin=winner===0&&!!boss;
  endBeamStruggle(view);view.ending=true;view.summoning=true;view.effects=[];view.moveLabels?.clear();view.notice=null;view.label=null;view.focus(null,null);view.letterbox=.6;view.cameraZoom=1;view.cameraPanY=0;view.outroTime=0;view.hudOpacity=1;
  view.stage?.classList.add('outro-active');view.stage?.style.setProperty('--outro-hud','1');
@@ -24,6 +24,7 @@ export async function playRaidOutro({view,audio,fighters,winner,name,wait,valid}
     heroes.forEach((p,i)=>{p.presentationFacing='front';p.direction=0;p.action=null;p.outroInjured=p.hp/p.max<.3;p.outroHero=!p.isBoss;p.heroEntrance=!p.isBoss;p.el?.classList.add('outro-hero');p.el?.classList.toggle('outro-injured',p.outroInjured);if(p.formKey)applyFormArt(view,p,p.formKey);else{const img=p.el?.querySelector('img');if(img)view.sprite?.(img,p.id,true,false)}view.move(p,positions[i],600);});
     if(bossWin){audio.cry(boss.id,!!boss.bundled);audio.sfx('dark','charge');}
    }
+   if(phase==='pose'&&reveal){if(!await reveal()||!valid())return false;state.phaseStarted=view.outroTime;}
    if(phase==='title')audio.sfx('normal','victory');
    await wait(duration);if(!valid())return false;
   }

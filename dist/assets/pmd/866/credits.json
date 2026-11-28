@@ -1,0 +1,8 @@
+{
+  "sources": [
+    "https://play.pokemonshowdown.com/sprites/gen5ani/mrrime.gif",
+    "https://play.pokemonshowdown.com/sprites/gen5ani-back/mrrime.gif"
+  ],
+  "changes": "Decoded RGBA frames without scaling or palette reduction. Padded to 80px cells. Front/back views repeated across directional rows; whole source poses sampled for battle states.",
+  "build": "node scripts/build-mr-rime-animation-v94.mjs"
+}

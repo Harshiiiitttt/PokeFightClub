@@ -16,7 +16,7 @@ async function wait(ms){for(let i=0;i<Math.ceil(ms/1000*60);i++){
  minDistance=Math.min(minDistance,Math.hypot(a.pos.x-b.pos.x,a.pos.y-b.pos.y));const ab=duelBody(a),bb=duelBody(b);assert(Math.max(Math.abs(ab.x-bb.x)-(ab.w+bb.w)/2,Math.abs(ab.y-bb.y)-(ab.h+bb.h)/2)>=duelClearanceMargin(view)-.1,'Sprites must not overlap during close attacks');
  for(const [j,p] of [a,b].entries()){
   const other=j?a:b,expected=directionToward(p.pos,other.pos),difference=Math.min((p.direction-expected+8)%8,(expected-p.direction+8)%8);
-  assert(difference<=1,'Native facing must track the opponent while walking/attacking');assert(p.pos.x>=81&&p.pos.x<=459&&p.pos.y>=319&&p.pos.y<=751,'Fighters must stay inside arena');paths[j].push({...p.pos});
+  assert(difference<=1,'Native facing must track the opponent while walking/attacking');assert(p.pos.x>=47&&p.pos.x<=493&&p.pos.y>=273&&p.pos.y<=781,'Fighters must stay inside arena');paths[j].push({...p.pos});
  }
  if(frames%4===0){studio.renderCompositeFrame();fs.writeFileSync(dir+'/'+String(written++).padStart(4,'0')+'.png',studio.canvas.native.toBuffer('image/png'));}
 }}
@@ -27,7 +27,7 @@ for(const [i,p] of [a,b].entries()){assert(Math.hypot(p.pos.x-start[i].x,p.pos.y
 assert(elapsed/sequence.length<1.6,'Exchanges should be quick and continuous');
 const hp=b.hp,pos={...b.pos};await choreographTrainerExchange({actor:a,target:b,move:moves.find(m=>m.name==='quick-attack'),damage:0,mult:1,crit:false,dodge:true},{view,audio,wait,valid:()=>true,rng:()=>.64,log(){}});assert.equal(b.hp,hp,'Visible evasion must preserve the real dodge outcome');assert(Math.hypot(b.pos.x-pos.x,b.pos.y-pos.y)>45);assert.equal(view.trainerAttack.result,'DODGED');
 // Planner remains safe at extreme arena positions and for either attacking side.
-for(let i=0;i<100;i++){const actor={...a,pos:{x:i%2?82:458,y:i%3?320:750}},target={...b,pos:{x:i%2?458:82,y:i%3?750:320}},p=duelFormation(actor,target,()=>i/100,i%2===0,i);assert(Math.hypot(p.actor.x-p.target.x,p.actor.y-p.target.y)>=p.reach+(i%2===0?12:28)-.001);for(const q of [p.actor,p.target])assert(q.x>=82&&q.x<=458&&q.y>=320&&q.y<=750);}
+for(let i=0;i<100;i++){const actor={...a,pos:{x:i%2?48:492,y:i%3?274:780}},target={...b,pos:{x:i%2?492:48,y:i%3?780:274}},p=duelFormation(actor,target,()=>i/100,i%2===0,i);assert(Math.hypot(p.actor.x-p.target.x,p.actor.y-p.target.y)>=p.reach+(i%2===0?12:28)-.001);for(const q of [p.actor,p.target])assert(q.x>=48&&q.x<=492&&q.y>=274&&q.y<=780);}
 fs.writeFileSync('D:/pokemon-reference/continuous-v23-frame-count.txt',String(written));studio.renderCompositeFrame();fs.writeFileSync('D:/pokemon-reference/continuous-duel-v23.png',studio.canvas.native.toBuffer('image/png'));
 let preKO=0;b.hp=10;view.waitForFinisher=async ms=>{assert.equal(ms,460);assert.equal(b.hp,10,'Continuous duel must slow before the finishing hit removes HP');preKO++;for(let i=0;i<28;i++)view.draw(1/60);};
 await choreographTrainerExchange({actor:a,target:b,move:moves.find(m=>m.name==='quick-attack'),damage:15,mult:1,crit:false,dodge:false},{view,audio,wait:async ms=>{for(let i=0;i<Math.ceil(ms/1000*60);i++)view.draw(1/60);},valid:()=>true,rng:()=>.64,log(){}});assert.equal(preKO,1);assert.equal(b.hp,0);assert.equal(view.fighters.filter(p=>p.team===1&&!p.reserve&&p.hp>0).length,1,'Replacement must enter after the actual faint');

@@ -1,4 +1,4 @@
-import {ARENA_RAILS} from './arena-layout.js?v=32';
+import {ARENA_RAILS} from './arena-layout.js?v=116';
 export function drawChannelBoards(c,view){
  if(!view.trainerMode)return;c.save();c.font='700 11px "Space Grotesk",Inter,sans-serif';c.textBaseline='middle';c.textAlign='left';
  const time=view.cinematic?view.clock:0;

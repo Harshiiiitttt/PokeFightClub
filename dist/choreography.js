@@ -1,15 +1,16 @@
-import {trainerAttackStart,trainerAttackResult} from './trainer-duel.js?v=32';
-import {beforeFinishingHit} from './finishing-hit.js?v=32';
-import {guardianHomes,guardianContactDistance} from './guardian-spacing.js?v=32';
-import {beginBeamStruggle,endBeamStruggle} from './beam-struggle.js?v=32';
-import {megaForms} from './mega.js?v=32';
-import {GUARDIAN_AWAKENINGS} from './battle-modes.js?v=32';
-import {applyFormArt,EVOLVED_FORM_KEYS} from './form-art.js?v=32';
-import {spriteExtent} from './sprite-layout.js?v=32';
-import {isContactMove,hitStrength} from './combat-feel.js?v=32';
-import {directionToward} from './pmd-animation.js?v=32';
-import {arenaMoveMultiplier} from './arena-catalog.js?v=32';
-import {title,colors,effectiveness} from './engine.js?v=32';
+import {queueTypeFlight,queueTypeCharge} from './type-signatures.js?v=116';
+import {trainerAttackStart,trainerAttackResult} from './trainer-duel.js?v=116';
+import {beforeFinishingHit} from './finishing-hit.js?v=116';
+import {guardianHomes,guardianContactDistance} from './guardian-spacing.js?v=116';
+import {beginBeamStruggle,endBeamStruggle} from './beam-struggle.js?v=116';
+import {megaForms} from './mega.js?v=116';
+import {GUARDIAN_AWAKENINGS} from './battle-modes.js?v=116';
+import {applyFormArt,EVOLVED_FORM_KEYS} from './form-art.js?v=116';
+import {spriteExtent} from './sprite-layout.js?v=116';
+import {isContactMove,hitStrength} from './combat-feel.js?v=116';
+import {directionToward} from './pmd-animation.js?v=116';
+import {arenaMoveMultiplier} from './arena-catalog.js?v=116';
+import {title,colors,effectiveness} from './engine.js?v=116';
 const signature=new Set(['thunder','roar-of-time','precipice-blades','spacial-rend','dragon-ascent','shadow-force','hydro-pump','solar-beam','aeroblast','dynamax-cannon','eternabeam','judgment','light-that-burns-the-sky','core-enforcer']);
 const assets={fire:'fireball',water:'waterwisp',electric:'electroball',grass:'energyball',ice:'iceball',ghost:'shadowball',psychic:'shadowball',dragon:'shadowball',dark:'shadowball',poison:'poisonwisp',fairy:'energyball',steel:'rock2',normal:'energyball',fighting:'energyball'};
 export async function choreograph(a,{view,audio,wait:w,valid,rng,log,onDamage}){
@@ -22,7 +23,7 @@ export async function choreograph(a,{view,audio,wait:w,valid,rng,log,onDamage}){
   anticipated=true;return beforeFinishingHit(view,hits,{wait:w,valid,audio,color:c});
  };
  actor.direction=directionToward(source,dest);if(!a.spacedRaid&&(!raidClose||actor.isBoss||actor.mega))view.focus(actor,target,hero);actor.charge=true;actor.aura=c;actor.lean=-ny*5;for(const {al,pos} of squadOrigins){al.direction=directionToward(pos,dest);al.charge=true;al.aura=c;}view.announce(actor,move);for(const al of squad)view.announce(al,move);if(!actor.lastStand&&actor.hp/actor.max<.25&&view.fighters.filter(p=>p.team===actor.team&&p.hp>0).length===1){actor.lastStand=true;view.message('LAST STAND — '+title(actor.name),700);log(title(actor.name)+' is the last hope for '+view.teamName(actor.team)+'!');audio.cry(actor.id,!!actor.bundled)}log(squad.length?`${title(actor.name)} leads a ${squad.length+1}-Pokémon squad assault with ${title(move.name)}!`:`${title(actor.name)} uses ${title(move.name)} on ${title(target.name)}!`);
- const warmup=raidClose?(actor.isBoss?400:290):hero?540:physical?240:360;view.addFx('gather',source,source,c,warmup,{asset,hero});audio.sfx(move.type,'charge');if(hero||actor.isBoss)audio.cry(actor.id,!!actor.bundled);await w(warmup);if(!valid())return;
+ const warmup=raidClose?(actor.isBoss?400:290):hero?540:physical?240:360;view.addFx('gather',source,source,c,warmup,{asset,hero});queueTypeCharge(view,a,warmup,c);audio.sfx(move.type,'charge');if(hero||actor.isBoss)audio.cry(actor.id,!!actor.bundled);await w(warmup);if(!valid())return;
  actor.charge=false;actor.lean=ny*8;actor.animKey=null;actor.gbaAnimKey=null;for(const {al} of squadOrigins)al.charge=false;if(!physical){actor.action='Shoot';await w(view.attackDelay(actor,'Shoot'));if(!valid())return;}
  if(physical&&!raidClose&&!['shadow-force','dragon-ascent'].includes(move.name)){
   const pullback=move.fx==='slash'?18:move.name==='body-slam'?22:move.fx==='kick'?16:12;
@@ -64,7 +65,7 @@ export async function choreograph(a,{view,audio,wait:w,valid,rng,log,onDamage}){
   }
   if(!['slash','bite','punch','kick','tail'].includes(kind))kind='impact';
   const hits=raidClose?1:move.name==='close-combat'?3:move.fx==='kick'?2:1;
-  for(let i=0;i<hits;i++){actor.animKey=null;actor.gbaAnimKey=null;view.addFx('strike-arc',contact,dest,c,180,{flip:i%2});const hit={x:dest.x+(i%2?9:-9),y:dest.y+(i%2?-5:5)};if(!dodge||kind!=='impact')view.addFx(kind,contact,hit,c,160);if(i<hits-1){if(!dodge&&mult>0){target.hitUntil=view.clock+.08;view.burst(hit,c,6);audio.sfx('fighting','impact',false,{fx:'punch'})}actor.lean=ny*(i%2?12:-4);await w(100);if(!valid())return}}
+  for(let i=0;i<hits;i++){actor.animKey=null;actor.gbaAnimKey=null;view.addFx('strike-arc',contact,dest,c,180,{flip:i%2,moveType:move.type,moveName:move.name});view.addFx('type-attack',contact,dest,c,230,{moveType:move.type,contact:true});const hit={x:dest.x+(i%2?9:-9),y:dest.y+(i%2?-5:5)};if(!dodge||kind!=='impact')view.addFx(kind,contact,hit,c,160);if(i<hits-1){if(!dodge&&mult>0){target.hitUntil=view.clock+.08;view.burst(hit,c,6);audio.sfx('fighting','impact',false,{fx:'punch'})}actor.lean=ny*(i%2?12:-4);await w(100);if(!valid())return}}
  }else if(move.name==='thunder'){
   const top={x:dest.x-28,y:dest.y-170};
   view.addFx('bolt',top,dest,c,280);
@@ -79,10 +80,11 @@ export async function choreograph(a,{view,audio,wait:w,valid,rng,log,onDamage}){
  }else if(move.fx==='meteor'){
   view.addFx('meteor',source,dest,c,780);await w(430);if(!await anticipate())return;await w(160);
  }else if(move.fx==='slash'){
-  view.addFx('slash-wave',view.mouth(actor,target),dest,c,500);await w(250);if(!await anticipate())return;await w(160);
+  if(!queueTypeFlight(view,a,view.mouth(actor,target),dest,c,410))view.addFx('slash-wave',view.mouth(actor,target),dest,c,500);await w(250);if(!await anticipate())return;await w(160);
  }else{
   const kind=move.name==='flamethrower'||move.name==='sacred-fire'?'flame':move.fx==='burst'?'orb':move.fx;
-  if(move.name==='hydro-pump'&&actor.id===9){const mouth=view.mouth(actor,target);for(const side of [-1,1])view.addFx('beam',{x:mouth.x+side*14,y:mouth.y},dest,c,620,{asset,caster:actor,victim:target,muzzleX:side*14})}
+  if(queueTypeFlight(view,a,view.mouth(actor,target),dest,c,420)){}
+  else if(move.name==='hydro-pump'&&actor.id===9){const mouth=view.mouth(actor,target);for(const side of [-1,1])view.addFx('beam',{x:mouth.x+side*14,y:mouth.y},dest,c,620,{asset,caster:actor,victim:target,muzzleX:side*14})}
   else view.addFx(kind,view.mouth(actor,target),dest,c,620,{asset,wide:hero,...(['beam','flame'].includes(kind)?{caster:actor,victim:target}:{})});
   await w(280);if(!await anticipate())return;await w(140);
  }
@@ -100,7 +102,7 @@ export async function choreograph(a,{view,audio,wait:w,valid,rng,log,onDamage}){
    target.hp=Math.max(1,Math.min(target.hp,Math.round(target.max*.2)));
    lowHpMegas.push(target);
   }
-  trainerAttackResult(view,a);target.faintAt=view.clock+(raidClose?.08:.32);onDamage?.(effDmg,actor,target);view.impact(target,c,strength);view.updateHP(target);const shown=target.isBoss?effDmg:Math.min(100,Math.round(effDmg/target.max*100));view.damage(target,squad.length?`${crit?'CRIT ':'SQUAD '}−${shown}`:(crit?'CRITICAL −'+shown:'−'+shown),crit);audio.sfx(move.type,'impact',strength,move);if(heavy)view.burst(target.pos,'#b29c78',12);
+  trainerAttackResult(view,a);target.faintAt=view.clock+(raidClose?.08:.32);onDamage?.(effDmg,actor,target);view.impact(target,c,strength);view.updateHP(target);view.addFx('element-impact',target.pos,target.pos,c,450,{element:move.name==='muddy-water'?'mud':move.type});const shown=target.isBoss?effDmg:Math.min(100,Math.round(effDmg/target.max*100));view.damage(target,squad.length?`${crit?'CRIT ':'SQUAD '}−${shown}`:(crit?'CRITICAL −'+shown:'−'+shown),crit);audio.sfx(move.type,'impact',strength,move);if(heavy)view.burst(target.pos,'#b29c78',12);
   if(a.splashTargets?.length){for(const sub of a.splashTargets){const sd=Math.max(1,Math.round(effDmg*.72));sub.hp=Math.max(0,sub.hp-sd);if(raidClose&&view.canLowHpMega?.(sub)&&sub.hp<=sub.max*.65){sub.hp=Math.max(1,Math.min(sub.hp,Math.round(sub.max*.22)));lowHpMegas.push(sub);}sub.faintAt=view.clock+(raidClose?.08:.32);onDamage?.(sd,actor,sub);view.impact(sub,c,.32);view.updateHP(sub);if(!raidClose)view.damage(sub,'−'+Math.min(100,Math.round(sd/sub.max*100)),false);}}
   const recoil=finisher?36:heavy?25:15;view.move(target,{x:clamp(dest.x+nx*recoil,40,500),y:clamp(dest.y+ny*recoil,190,805)},180,0,0,'recoil');
   if(['fire','water','ice','ground','rock','electric'].includes(move.type))view.scar(dest,move.type);if(move.type==='water')view.addFx('splash',dest,dest,c,560);if(move.type==='ice')view.addFx('ice-shards',dest,dest,c,500);if(move.type==='fire'&&heavy)view.addFx('smoke',dest,dest,c,850);if(move.name==='thunder'&&!raidClose){await w(140);if(!valid())return;audio.sfx('electric','thunder');}

@@ -1,0 +1,8 @@
+{
+  "sources": [
+    "https://github.com/rh-hideout/pokeemerald-expansion/blob/master/graphics/pokemon/mr_rime/front.png",
+    "https://github.com/rh-hideout/pokeemerald-expansion/blob/master/graphics/pokemon/mr_rime/back.png"
+  ],
+  "changes": "Palette background made transparent. Native 64x64 GBA pixels retained; animated by the existing GBA battle-state renderer.",
+  "build": "node scripts/build-mr-rime-gba-v95.mjs"
+}

@@ -17,5 +17,11 @@ assert.equal(new Set(hashes).size,6,'Attack families must remain visually distin
 for(const style of ['strike','recoil','smooth']){let previous=0;for(let i=0;i<=100;i++){const p=attackEase(i/100,style);assert(p>=previous&&p<=1,'Motion must not overshoot contact spacing');previous=p;}assert.equal(attackEase(0,style),0);assert.equal(attackEase(1,style),1);}
 assert(attackEase(.25,'strike')<attackEase(.25,'smooth'));assert(attackEase(.25,'recoil')>attackEase(.25,'smooth'));
 assert.equal(drawAttackPolish(ctx,{kind:'beam'},-1),false);
+const specials=[{kind:'orb',moveName:'shadow-ball',moveType:'ghost',color:'#ba92fa'},{kind:'orb',moveName:'fire-blast',moveType:'fire',color:'#ff9c45'},{kind:'orb',moveName:'aura-sphere',moveType:'fighting',color:'#7fd6ff'},{kind:'orb',moveName:'moonblast',moveType:'fairy',color:'#ffb8e7'},{kind:'ranged-detonate',moveName:'shadow-ball',moveType:'ghost',color:'#ba92fa',wide:true}];
+const spHashes=specials.map(sp=>{const sc=createCanvas(360,260),sctx=sc.getContext('2d');assert(drawAttackPolish(sctx,{...sp,from:{x:65,y:185},to:{x:280,y:100}},.45));return sc.toBuffer('image/png').toString('base64');});
+assert.equal(new Set(spHashes).size,specials.length,'Signature ranged moves and detonations must look distinct');
+const allTypes=['normal','fire','water','electric','grass','ice','fighting','poison','ground','flying','psychic','bug','rock','ghost','dragon','dark','steel','fairy'];
+const typeHashes=allTypes.map(moveType=>{const tc=createCanvas(360,260),tctx=tc.getContext('2d');assert(drawAttackPolish(tctx,{kind:'type-attack',moveType,color:'#ffffff',contact:true,from:{x:120,y:150},to:{x:240,y:130}},.45),'Every type must render type-attack');return tc.toBuffer('image/png').toString('base64');});
+assert.equal(new Set(typeHashes).size,18,'All 18 Pokémon types must have visually unique attack animations');
 fs.writeFileSync('D:/pokemon-reference/attack-effects-v20.png',image.toBuffer('image/png'));
-console.log('PASS: six distinct native attack effects, deterministic replay, accelerating strikes, fast recoil and no movement overshoot.');
+console.log('PASS: six distinct native attack effects, 18 unique type attack motifs, deterministic replay, accelerating strikes, fast recoil and no movement overshoot.');

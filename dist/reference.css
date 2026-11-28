@@ -9,8 +9,11 @@ body{background:#0b0f14}.topbar{height:58px;padding:0 28px;border-color:#252b34}
 /* Sprite pixels are normalized inside a shared, foot-anchored render box. */
 .overhead-fighter .overhead-sprite{display:none!important}.overhead-fighter .pmd-sprite{max-width:none;max-height:none;object-fit:initial}.overhead-fighter i{top:68%;bottom:auto;height:7%;left:28%;width:44%}
 .overhead-fighter .pmd-sprite{filter:drop-shadow(1px 0 0 #c7d5dd55) drop-shadow(-1px 0 0 #c7d5dd55) drop-shadow(0 2px 0 #13172799)}
-.overhead-fighter .pmd-sprite{transform-origin:50% 85%;transition:rotate .28s ease-in,opacity .28s}
-.overhead-fighter.fainted .pmd-sprite{rotate:72deg;opacity:.55}
+.overhead-fighter .pmd-sprite{transform-origin:50% 56%;transition:transform .28s ease-in,opacity .28s}
+.overhead-fighter.fainted{opacity:.9!important;filter:saturate(.45)!important}
+.overhead-fighter.fainted .pmd-sprite{transform:translate(-50%,-50%) rotate(72deg);opacity:.62}
+.overhead-fighter.recalling-silhouette{opacity:1!important;filter:none!important}
+.overhead-fighter.recalling-silhouette .pmd-sprite{opacity:1!important;filter:brightness(0) saturate(100%) invert(24%) sepia(98%) saturate(5600%) hue-rotate(340deg) brightness(106%) drop-shadow(0 0 8px #ff2e58)!important}
 @media(prefers-reduced-motion:reduce){.overhead-fighter .pmd-sprite{transition:none}}
 .reference-heading h1{font:650 clamp(22px,3vw,34px)/1.1 system-ui,sans-serif;letter-spacing:-.04em;color:#f2efe7;margin:0}
 .workspace,.battle-column,.setup,.below-stage{min-width:0}
@@ -30,3 +33,6 @@ body{background:#0b0f14}.topbar{height:58px;padding:0 28px;border-color:#252b34}
 /* Pixel arena opening, sharing the health-panel palette and typography. */
 .intro-overlay{justify-content:center;background:transparent}.prebattle-card{width:84%;padding:15px 12px 12px;background:#171b26ed;border:2px solid #c7d3d2;box-shadow:4px 4px 0 #0b1018;border-radius:2px;text-align:center}.prebattle-card>small{font:1.55cqw/1.5 BattlePixel,monospace;color:#b7c6d1;letter-spacing:.1em}.ready-teams{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;margin:16px 0}.ready-teams strong{font:1.65cqw/1.7 BattlePixel,monospace;color:#ff9b87}.ready-teams strong:last-child{color:#f4cf67}.ready-teams b{font:3cqw BattlePixel,monospace;color:#f6f1d8}.intro-overlay #stage-start{width:100%;margin:0;padding:12px 4px;border:1px solid #fae5a4;border-radius:1px;background:#e9cb74;color:#20202b;font:2.2cqw/1.4 BattlePixel,monospace;text-shadow:none;filter:none;letter-spacing:0}.intro-overlay #stage-start:hover{transform:none;background:#f7d98c}.intro-overlay .prebattle-card p{font:1.3cqw/1.6 monospace;background:transparent;margin:9px 0 0;padding:0;letter-spacing:.06em;color:#aab8c6}#match-intro:not([hidden]){inset:38% 0 37%;z-index:1001;gap:12px;background:#111722ed;border-top:3px solid #e96b57;border-bottom:3px solid #e3ba4e;box-shadow:0 7px 0 #11172277,0 -7px 0 #11172277;overflow:hidden}#match-intro small{font:1.6cqw BattlePixel,monospace;letter-spacing:.08em;color:#aabccc}#match-intro strong{font:2.65cqw/1.6 BattlePixel,monospace;letter-spacing:0;max-width:94%;text-shadow:2px 2px #080d15;color:#ffb29d}#match-intro strong:last-child{color:#f5d984}#match-intro b{font:4.5cqw BattlePixel,monospace;color:#fbf7dd;text-shadow:3px 3px #080d15}.result h2{font-family:BattlePixel,monospace;font-size:3.2cqw;line-height:1.8;max-width:88%}
 .ready-teams strong{font-size:2cqw}
+
+/* Shared live/Studio poses: small anticipations and type-specific hit responses. */
+.trainer-duel-mode .overhead-fighter:not(.fainted) .pmd-sprite{transform:translate(-50%,-50%) rotate(var(--lean,0deg)) scale(var(--react-x,1),var(--react-y,1));transition:none}

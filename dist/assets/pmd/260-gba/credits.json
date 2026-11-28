@@ -1,0 +1,5 @@
+{
+  "source": "https://github.com/rh-hideout/pokeemerald-expansion/blob/master/graphics/pokemon/swampert/overworld.png",
+  "changes": "Palette background removed. Native 32x32 full-body walking pixels arranged into app battle-state sheets without stretching.",
+  "build": "node scripts/build-swampert-gba-v97.mjs"
+}

@@ -1,0 +1,23 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {view} from './test-trainer-native.mjs';
+import {createFighter,moves} from '../dist/engine.js';
+import {setTrainerIdentity} from '../dist/trainer-rosters.js';
+import {choreographTrainerExchange} from '../dist/trainer-combat.js';
+import {playTrainerOutro} from '../dist/trainer-duel.js';
+import {drawReferenceHeader} from '../dist/reference-header.js';
+const cache=JSON.parse(fs.readFileSync('dist/pokemon.json'));
+setTrainerIdentity(view,['ash-kalos','blue']);view.pokemonOnly=false;
+const [p,a,next]=[25,9,6].map((id,i)=>Object.assign(createFighter(cache[id],i===1?1:0,0),{trainerDuel:true,reserve:i===2}));
+view.mount([p,a,next]);view.referenceDuel=true;view.canLowHpMega=view.canMidEvolve=()=>false;p.hp=1;
+const sounds=[],audio={sfx(){},cry(){},synth:s=>sounds.push(s),duck(){},background(){}},wait=async ms=>{for(let i=0;i<Math.ceil(ms/1000*60);i++)view.draw(1/60);};
+await choreographTrainerExchange({actor:a,target:p,move:moves.find(m=>m.name==='tackle'),damage:15,mult:1,dodge:false,crit:false},{view,audio,wait,valid:()=>true,rng:()=>.5,log(){}});
+assert(p.ashRetreatDone&&p.el&&p.hp===0);assert.equal(p.retiredAt,undefined);assert(!p.el.classList.contains('recalling-silhouette'));
+assert(!next.reserve&&next.el,'Replacement enters while Pikachu stays beside Ash');
+assert(!sounds.includes('recall_beam')&&!sounds.includes('ball_snap'),'No recall audio for Pikachu');
+view.retireFainted(p);await wait(1000);assert(p.el,'Generic cleanup must not recall Pikachu');
+view.duelFinalDefeat=p;await playTrainerOutro({view,audio,winner:1,wait,valid:()=>true});assert(p.el&&p.retiredAt===undefined,'Final-KO outro also keeps Pikachu outside');
+// Sample the backdrop away from portraits/text; the HUD background tops out at 20% alpha.
+const c=view.overlayCtx;c.clearRect(0,0,540,960);view.matchIntro=null;view.trainerOutro=null;view.hudOpacity=1;view.hudTarget=1;
+drawReferenceHeader(c,view);const pixel=c.getImageData(266,2,1,1).data;assert(pixel[3]>=45&&pixel[3]<=51,'HUD shade uses approximately 20% opacity, not full-panel alpha');
+console.log('PASS: Ash Pikachu remains outside through replacement, cleanup and outro; no recall SFX/silhouette; HUD background is 20% while content stays readable.');

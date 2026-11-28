@@ -10,11 +10,6 @@ export async function beforeFinishingHit(view,hits,{wait,valid,audio,color='#fff
  return valid();
 }
 export function drawFinishingHit(ctx,view){
- const beat=view.finisherBeat;if(!beat)return;
- ctx.save();ctx.strokeStyle=beat.color;ctx.lineWidth=2;ctx.globalAlpha=.65;
- for(const p of beat.targets){if(p.hp<=0)continue;const r=68+Math.sin((view.clock-beat.start)*18)*5;
-  ctx.beginPath();ctx.ellipse(p.pos.x,p.pos.y+30,r,r*.38,0,0,Math.PI*2);ctx.stroke();
-  for(const side of [-1,1]){ctx.beginPath();ctx.moveTo(p.pos.x+side*82,p.pos.y-38);ctx.lineTo(p.pos.x+side*68,p.pos.y-25);ctx.stroke();}
- }
- ctx.restore();
+ if(!view.finisherBeat)return;
+ ctx.save();ctx.globalAlpha=.08;ctx.fillStyle='#0c101a';ctx.fillRect(0,0,540,960);ctx.restore();
 }

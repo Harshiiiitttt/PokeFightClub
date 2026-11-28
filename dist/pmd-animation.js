@@ -1,6 +1,6 @@
-import {EVOLVED_FORM_KEYS} from './form-art.js?v=32';
-import {spriteKey} from './sprite-form.js?v=32';
-import {visibleBounds,animationBounds,paintSprite} from './sprite-layout.js?v=32';
+import {EVOLVED_FORM_KEYS} from './form-art.js?v=116';
+import {spriteKey} from './sprite-form.js?v=116';
+import {visibleBounds,animationBounds,paintSprite} from './sprite-layout.js?v=116';
 
 export function animationFrame(anim,seconds,loop=true){
  const ds=anim.durations,total=ds.reduce((a,b)=>a+b,0);
@@ -32,7 +32,7 @@ export function loadPmdImages(view){
 
 const gbaSheetCache=new WeakMap();
 
-export function quantizeToGbaCanvas(image,isBack=false,mirrorBack=false){
+export function quantizeToGbaCanvas(image,isBack=false,mirrorBack=false,preservePixels=false){
  const rawImg=image._native||image.native||image;
  const sw=rawImg.naturalWidth||rawImg.width||image.naturalWidth||image.width||0,sh=rawImg.naturalHeight||rawImg.height||image.naturalHeight||image.height||0;
  if(!sw||!sh||typeof document==='undefined')return null;
@@ -45,10 +45,10 @@ export function quantizeToGbaCanvas(image,isBack=false,mirrorBack=false){
  ctx.imageSmoothingEnabled=false;
  ctx.clearRect(0,0,64,64);
  const maxDim=Math.max(1,sb.width,sb.height);
- const targetSpan=Math.min(50,maxDim);
+ const targetSpan=Math.min(preservePixels?60:50,maxDim);
  const scale=targetSpan/maxDim;
  const dw=Math.max(1,Math.round(sb.width*scale)),dh=Math.max(1,Math.round(sb.height*scale));
- const dx=Math.floor((64-dw)/2),dy=Math.floor(57-dh);
+ const dx=Math.floor((64-dw)/2),dy=preservePixels?Math.max(1,Math.floor(62-dh)):Math.floor(57-dh);
  if(mirrorBack){
   ctx.save();
   ctx.translate(64,0);
@@ -118,7 +118,7 @@ export function quantizeToGbaCanvas(image,isBack=false,mirrorBack=false){
  return {canvas:out,imageData:imgData,bounds:visibleBounds(out,{x:0,y:0,width:64,height:64})};
 }
 
-function renderGbaPoseFrame(targetCtx,baseData,bounds,frameX,frameY,pose){
+function renderGbaPoseFrame(targetCtx,baseData,bounds,frameX,frameY,pose,rigid=false){
  const out=targetCtx.createImageData(64,64);
  const src=baseData.data,dst=out.data;
  const splitY=Math.round(bounds.y+bounds.height*.58);
@@ -130,7 +130,11 @@ function renderGbaPoseFrame(targetCtx,baseData,bounds,frameX,frameY,pose){
    const sIdx=(sy*64+sx)*4;
    if(!src[sIdx+3])continue;
    let dx=0,dy=0;
-   if(isUpper){
+   if(rigid){
+    // Preserve the complete GBA silhouette; do not split its hat, hands, belly or cane.
+    dx=Math.max(-bounds.x,Math.min(64-bounds.x-bounds.width,pose.upperDx||0));
+    dy=Math.max(-bounds.y,Math.min(64-bounds.y-bounds.height,pose.upperDy||0));
+   }else if(isUpper){
     const isWing=sx<bounds.x+wingMargin||sx>=bounds.x+bounds.width-wingMargin;
     dx=pose.upperDx||0;
     dy=(pose.upperDy||0)+(isWing?(pose.wingDy||0):0);
@@ -159,7 +163,7 @@ export function ensureGbaSheet(image,id,isBack=false,mirrorBack=false){
  const cacheKey=`${id}-${isBack?'back':'front'}-${mirrorBack?'1':'0'}-${image.src||''}-${image.naturalWidth||image.width||0}`;
  if(byKey.has(cacheKey))return byKey.get(cacheKey);
 
- const base=quantizeToGbaCanvas(image,isBack,mirrorBack);
+ const base=quantizeToGbaCanvas(image,isBack,mirrorBack,id===866);
  if(!base)return null;
 
  const fDir=isBack?-1:1,xDir=isBack?1:-1;
@@ -249,7 +253,7 @@ export function ensureGbaSheet(image,id,isBack=false,mirrorBack=false){
  sctx.imageSmoothingEnabled=false;
  const anims={};
  for(const [name,def] of Object.entries(stateDefs)){
-  def.poses.forEach((pose,f)=>renderGbaPoseFrame(sctx,base.imageData,base.bounds,f*64,def.row*64,pose));
+  def.poses.forEach((pose,f)=>renderGbaPoseFrame(sctx,base.imageData,base.bounds,f*64,def.row*64,pose,id===866));
   anims[name]={name,row:def.row,width:64,height:64,hit:def.hit,durations:def.durations};
  }
  const entry={sheet,anims,bounds:base.bounds,baseCanvas:base.canvas};
@@ -266,7 +270,7 @@ export function gbaState(view,p,fallback){
  const mirrorBack=fallback?.dataset?.mirrorBack==='1';
  const gba=ensureGbaSheet(fallback,p.id,isBack,mirrorBack);
  if(!gba)return null;
- let name=p.hp<=0?(view.clock>=(p.faintAt||0)?'Sleep':'Hurt'):p.hitUntil>view.clock?'Hurt':p.action||(p.charge?'Charge':p.motion?'Walk':'Idle');
+ let name=p.ashRetreatRunning?'Walk':p.ashFaintPending?'Hurt':p.hp<=0?(view.clock>=(p.faintAt||0)?'Sleep':'Hurt'):p.hitUntil>view.clock?'Hurt':p.action||(p.charge?'Charge':p.motion&&!p.motion.flood?'Walk':'Idle');
  const anim=gba.anims[name]||gba.anims.Idle;
  const key='gba-'+name+'-'+(isBack?'back':'front')+'-'+p.id;
  if(p.gbaAnimKey!==key){p.gbaAnimKey=key;p.gbaAnimStart=view.clock||0}
@@ -276,8 +280,9 @@ export function gbaState(view,p,fallback){
 
 export function pmdState(view,p){
  const rawForm=spriteKey(p),form=p.formKey|| (view.pmd?.[rawForm]?.anims?rawForm:String(p.id)),anims=view.pmd?.[form]?.anims;
- if((view.style==='gba'&&!p.mega&&!p.transformed)||!anims)return null;
- let name=p.hp<=0?(view.clock>=(p.faintAt||0)?'Sleep':'Hurt'):p.hitUntil>view.clock?'Hurt':p.action||(p.charge?'Charge':p.motion?'Walk':'Idle');
+ if((view.style==='gba'&&!p.mega&&!p.transformed&&!view.pmd?.[form]?.nativeGba)||!anims)return null;
+ let name=p.ashRetreatRunning?'Walk':p.ashFaintPending?'Hurt':p.hp<=0?(view.clock>=(p.faintAt||0)?'Sleep':'Hurt'):p.hitUntil>view.clock?'Hurt':p.action||(p.charge?'Charge':p.motion&&!p.motion.flood?'Walk':'Idle');
+ if(p.summoningCast&&['Charge','Shoot','SpAttack'].includes(name)&&(!anims.Charge||['Shoot','SpAttack','Attack'].includes(anims.Charge.name)))name='Idle';
  if(!anims[name])name=name==='Shoot'?'SpAttack':name==='Charge'?'SpAttack':'Idle';
  const anim=anims[name]||anims.Idle||anims.Walk;if(!anim)return null;
  const image=view.images['pmd-'+form+'-'+anim.name];if(!image)return null;
@@ -312,6 +317,7 @@ function drawAshGreninjaForm(canvas,clock){
  c.restore();
 }
 export function drawPmd(view,p){
+ if(p.conferenceRolling&&p.el){const canvas=p.el.querySelector('canvas');if(canvas)canvas.getContext('2d').clearRect(0,0,canvas.width,canvas.height);const image=p.el.querySelector('img');if(image)image.style.visibility='hidden';return;}
  const canvas=p.el.querySelector('canvas');if(!canvas)return;
  const fallback=p.el.querySelector('img');if(fallback?.style)fallback.style.display='none';
  const isRaid=!!view.fighters?.some(x=>x.isBoss)&&!p.isGuardian,megaScale=((isRaid&&!!p.mega)||!!p.phase2)&&!p.isGuardian;

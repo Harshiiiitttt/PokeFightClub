@@ -6,7 +6,9 @@ globalThis.document=document;let now=0,queue=[];
 globalThis.performance={now:()=>now};
 globalThis.requestAnimationFrame=f=>queue.push(f);
 globalThis.matchMedia=()=>({matches:false});
-const megaMode=process.argv.includes('--mega');
+const referenceMode=process.argv.includes('--reference-intro');if(referenceMode)document.querySelector('#reference-intro').checked=true;
+const megaMode=process.argv.includes('--mega'),editedMode=process.argv.includes('--edited-outro');
+if(editedMode){document.querySelector('#outro-smoke').checked=true;document.querySelector('#outro-tease').checked=true;}
 globalThis.localStorage={getItem:key=>megaMode&&key==='bt-reference-teams'?JSON.stringify([[6,94,384],[9,3,448]]):null,setItem:()=>{}};
 globalThis.Image=class{set src(v){this._src=v}};
 globalThis.Audio=class{play(){return Promise.resolve()}pause(){}};
@@ -19,6 +21,13 @@ const errors=[];const old=console.error;console.error=(...args)=>errors.push(arg
 await import('../dist/app.js');
 for(let i=0;i<20&&!document.querySelector('.overhead-fighter');i++)await new Promise(r=>setImmediate(r));
 assert.equal(errors.length,0,errors.join('\n'));
+const mode=document.querySelector('#battle-mode');
+assert.equal(mode.querySelector('option[selected]').value,'trainer-duel');
+assert.equal(document.querySelectorAll('.team-slot').length,12);
+// The checks below exercise the original Classic battle and its saved teams.
+for(const option of mode.querySelectorAll('option'))option.toggleAttribute('selected',option.value==='classic');
+mode.dispatchEvent(new document.defaultView.Event('change'));
+document.querySelector('[data-arena="stadium"]').click();
 assert.equal(document.querySelectorAll('.overhead-fighter').length,6);
 assert.equal(document.querySelectorAll('.hud-mon').length,6);
 assert.equal(document.querySelectorAll('.ready-lineups img').length,6,'Ready intro must show both selected lineups');
@@ -33,6 +42,8 @@ assert(completed,'Battle did not complete');await first;
 assert(!document.querySelector('#result').classList.contains('hidden'));
 assert.match(document.querySelector('#result h2').textContent,/WINS|STALEMATE/);
 console.log('Default matchup timing:',document.querySelector('#result-stats').textContent);
+if(editedMode){assert(document.querySelector('#result-stats').textContent.includes('Victory through smoke'),'Smoke reveal was not reached');assert(!document.querySelector('#outro-smoke').disabled,'Outro controls stayed locked after completion');document.querySelector('#copy-chapters').click();await Promise.resolve();assert(document.querySelector('#chapter-output').value.includes('Next in the arena'),'Challenger tease was not reached');}
+if(referenceMode)assert(document.querySelector('#result-stats').textContent.includes('Who will win?'),'Reference intro was not played');
 const firstLog=document.querySelector('#log').textContent;
 if(megaMode){assert(firstLog.includes('Mega Charizard X enters the battle!'));assert(firstLog.includes('Mega Blastoise enters the battle!'));}
 completed=false;const replay=document.querySelector('#replay').onclick().then(()=>completed=true);

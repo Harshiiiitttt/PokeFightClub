@@ -1,4 +1,4 @@
-import {visibleBounds} from './sprite-layout.js?v=32';
+import {visibleBounds} from './sprite-layout.js?v=116';
 // Portraits preserve their aspect ratio. Trainer faces use curated head crops keyed by visible bounds.
 const HEAD_BOUNDS={
  '22,8,37,69':{x:27,y:8,width:22,height:22},'24,2,34,77':{x:26,y:2,width:24,height:24},
@@ -18,11 +18,12 @@ export function drawHUDPortrait(c,image,x,y,size,head=false){
  const scale=Math.min(size/source.width,size/source.height),w=Math.round(source.width*scale),h=Math.round(source.height*scale);
  c.drawImage(image,source.x,source.y,source.width,source.height,Math.round(x+(size-w)/2),Math.round(y+(size-h)/2),w,h);return true;
 }
-export function drawRosterBall(c,x,y,status,active,color){
+export function drawRosterBall(c,x,y,status,active,color,incoming=false,pulse=0){
  c.save();const alpha=c.globalAlpha??1;c.translate(x,y);c.lineWidth=1.5;c.strokeStyle='#0a1420';
  if(active){c.strokeStyle=color;c.lineWidth=1.5;c.beginPath();c.arc(0,0,10,0,Math.PI*2);c.stroke();c.fillStyle=color;c.beginPath();c.moveTo(-3,14);c.lineTo(3,14);c.lineTo(0,11);c.closePath();c.fill();}
+ if(incoming&&!active){const wave=.5+.5*Math.sin(pulse*8);c.save();c.globalAlpha=alpha*(.45+.55*wave);c.strokeStyle='#ffe680';c.lineWidth=1.7;c.beginPath();c.arc(0,0,9.5+wave*2.2,0,Math.PI*2);c.stroke();c.restore();}
  c.globalAlpha=alpha*(status==='fainted'?.48:1);c.strokeStyle='#111b29';c.fillStyle=status==='fainted'?'#63717c':'#edf2e9';c.beginPath();c.arc(0,0,7.5,0,Math.PI*2);c.fill();c.stroke();
- c.fillStyle=status==='fainted'?'#454c5b':active?'#f5c659':'#dc6066';c.beginPath();c.arc(0,0,6.5,Math.PI,Math.PI*2);c.fill();
+ c.fillStyle=status==='fainted'?'#454c5b':active?'#f5c659':incoming?'#7ee8ff':'#dc6066';c.beginPath();c.arc(0,0,6.5,Math.PI,Math.PI*2);c.fill();
  c.strokeStyle='#172233';c.beginPath();c.moveTo(-7,0);c.lineTo(7,0);c.stroke();c.fillStyle='#172233';c.beginPath();c.arc(0,0,3,0,Math.PI*2);c.fill();c.fillStyle='#f5f2dc';c.beginPath();c.arc(0,0,1.5,0,Math.PI*2);c.fill();
  if(status==='fainted'){c.globalAlpha=alpha;c.strokeStyle='#e79b94';c.lineWidth=1.5;c.beginPath();c.moveTo(-5,-5);c.lineTo(5,5);c.moveTo(5,-5);c.lineTo(-5,5);c.stroke();}c.restore();
 }

@@ -14,7 +14,7 @@ import {GUARDIAN_AWAKENINGS} from '../dist/battle-modes.js';
 const {document}=parseHTML(fs.readFileSync('dist/index.html','utf8'));globalThis.document=document;
 function bindCanvas(el){const native=createCanvas(540,960),context=native.getContext('2d'),wrapped=new Proxy(context,{get:(o,k)=>typeof o[k]==='function'?(...a)=>o[k](...a.map(v=>v?.native||v?._native||v)):o[k],set:(o,k,v)=>{o[k]=v;return true}});el.native=native;el.getContext=()=>wrapped;for(const k of ['width','height'])Object.defineProperty(el,k,{get:()=>native[k],set:v=>native[k]=v});return el}
 const create=document.createElement.bind(document);document.createElement=tag=>{const e=create(tag);return tag==='canvas'?bindCanvas(e):e};for(const e of document.querySelectorAll('canvas'))bindCanvas(e);
-globalThis.Image=class extends Image{set src(path){if(!/^https?:/.test(path))super.src=fs.readFileSync('dist/'+path)}};
+globalThis.Image=class extends Image{set src(path){if(!/^https?:/.test(path))super.src=fs.readFileSync('dist/'+path.split('?')[0])}};
 const cache=JSON.parse(fs.readFileSync('dist/pokemon.json'));
 function sprite(el,id,battle,back){const image=new Image();image.src=fs.readFileSync(`dist/assets/classic/${back?'back':'front'}/${id}.png`);el._native=image;el.naturalWidth=image.width;el.naturalHeight=image.height;el.dataset.facing=back?'back':'front';}
 const stage=document.querySelector('#stage'),view=new BattleView(stage,sprite);view.style='pmd';

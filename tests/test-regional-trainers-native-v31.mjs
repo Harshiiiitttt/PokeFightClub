@@ -8,7 +8,7 @@ import {buildMatchupTeams} from '../dist/battle-modes.js';
 import {createFighter} from '../dist/engine.js';
 import {drawStadiumLife,stadiumPulse} from '../dist/trainer-arena-life.js';
 const data=JSON.parse(fs.readFileSync('dist/pokemon.json')),manifest=JSON.parse(fs.readFileSync('dist/assets/pmd/manifest.json'));
-assert.equal(TRAINERS.length,20);assert.equal(new Set(TRAINERS.map(t=>t.id)).size,20);assert.equal(TRAINERS.filter(t=>t.id.startsWith('ash-')).length,8);
+assert.equal(TRAINERS.length,44);assert.equal(new Set(TRAINERS.map(t=>t.id)).size,44);assert.equal(TRAINERS.filter(t=>t.id.startsWith('ash-')).length,8);
 for(const trainer of TRAINERS){assert.equal(trainer.team.length,6);assert.equal(new Set(trainer.team).size,6);const image=new Image();image.src=fs.readFileSync('dist/assets/trainers/'+trainer.art+'.png');assert(image.width>0);view.images['trainer-art-'+trainer.art]=image;
  for(const id of trainer.team){assert(data[id]?.moves.length&&data[id].stats.length===6);const pack=manifest[id];assert(pack);if(id!==866)assert(pack.anims.Idle&&pack.anims.Walk,'Regional fighters need native movement '+id);for(const anim of Object.values(pack.anims)){assert(anim.width>0&&anim.height>0&&anim.durations.length);assert(fs.existsSync('dist/assets/'+anim.path));}for(const path of [`classic/front/${id}.png`,`classic/back/${id}.png`,`audio/${id}.mp3`])assert(fs.statSync('dist/assets/'+path).size>100);}
 }

@@ -1,19 +1,22 @@
+import {drawTypeMotif} from './attack-polish.js?v=116';
 const segment=(c,a,b)=>{c.beginPath();c.moveTo(a.x,a.y);c.lineTo(b.x,b.y);c.stroke();};
 function leaf(c,x,y,size,angle,color){c.save();c.translate(x,y);c.rotate(angle);c.fillStyle=color;c.beginPath();c.moveTo(-size,0);c.quadraticCurveTo(0,-size*.7,size,0);c.quadraticCurveTo(0,size*.7,-size,0);c.fill();c.strokeStyle='#eefab8';c.lineWidth=1;segment(c,{x:-size*.6,y:0},{x:size*.6,y:0});c.restore();}
 function shard(c,x,y,size,angle){c.save();c.translate(x,y);c.rotate(angle);c.fillStyle='#86d5f0';c.beginPath();c.moveTo(0,-size);c.lineTo(size*.4,0);c.lineTo(0,size);c.lineTo(-size*.4,0);c.closePath();c.fill();c.fillStyle='#efffff';c.beginPath();c.moveTo(0,-size);c.lineTo(size*.4,0);c.lineTo(0,size*.4);c.closePath();c.fill();c.restore();}
 export function drawElementalDuelFX(c,e,t){
  if(e.kind==='ground-decal'){
   const a=Math.min(1,t*8)*(1-Math.max(0,(t-.25)/.75)),el=e.element||'normal',x=e.to.x,y=e.to.y+24;if(a<=0)return true;
-  c.save();c.globalAlpha=a*.62;
-  if(el==='fire'){for(let i=0;i<7;i++){const ang=i*.9+t*1.2,r=6+(i%3)*7;c.fillStyle=i%2?'#ffae4a':'#ff5a24';c.fillRect(x+Math.cos(ang)*r,y+Math.sin(ang)*r*.4-t*10,2,2);}}
-  else if(el==='ice'){for(let i=0;i<6;i++){const ang=i*1.05,px=x+Math.cos(ang)*16,py=y+Math.sin(ang)*6.5;c.strokeStyle='#e8ffff';c.lineWidth=1.2;c.beginPath();c.moveTo(px-2.5,py);c.lineTo(px+2.5,py);c.moveTo(px,py-2.5);c.lineTo(px,py+2.5);c.stroke();}}
-  else if(el==='electric'){c.strokeStyle='#ffe76a';c.lineWidth=1.3;for(let i=0;i<4;i++){const ang=i*1.57+Math.floor(t*12)*.7,r1=6,r2=18;c.beginPath();c.moveTo(x+Math.cos(ang)*r1,y+Math.sin(ang)*r1*.4);c.lineTo(x+Math.cos(ang+.25)*12,y+Math.sin(ang+.25)*5);c.lineTo(x+Math.cos(ang)*r2,y+Math.sin(ang)*r2*.4);c.stroke();}}
-  else if(el==='water'){const r=10+t*18;c.strokeStyle='#a8f0ff';c.lineWidth=1.2;c.beginPath();c.ellipse(x,y,r,r*.38,0,0,Math.PI*2);c.stroke();}
-  else if(el==='ground'||el==='rock'){for(let i=0;i<7;i++){const ang=i*.92,d=10+t*18;c.fillStyle=i%2?'#cbb68f':'#8c7a5c';c.fillRect(x+Math.cos(ang)*d,y+Math.sin(ang)*d*.4-Math.sin(Math.min(1,t*2)*Math.PI)*5,2.5,2);}}
-  else if(el==='grass'){c.fillStyle='#9be372';for(let i=0;i<5;i++){const ang=i*1.26+t*2;c.beginPath();c.ellipse(x+Math.cos(ang)*15,y+Math.sin(ang)*6,3.5,1.5,ang,0,Math.PI*2);c.fill();}}
-  else{c.strokeStyle=e.color||'#d7dff0';c.lineWidth=1.2;c.beginPath();c.ellipse(x,y,14+t*10,5+t*4,0,0,Math.PI*2);c.stroke();}
+  c.save();c.globalAlpha=a*.76;
+  if(el==='fire'){for(let i=0;i<10;i++){const ang=i*.68+t*1.4,r=7+(i%3)*9;c.fillStyle=i%2?'#ffb454':'#ff5a24';c.fillRect(x+Math.cos(ang)*r,y+Math.sin(ang)*r*.4-t*13,2.5,2.5);}}
+  else if(el==='ice'){for(let i=0;i<8;i++){const ang=i*.78,px=x+Math.cos(ang)*19,py=y+Math.sin(ang)*8;c.strokeStyle='#e8ffff';c.lineWidth=1.5;c.beginPath();c.moveTo(px-3,py);c.lineTo(px+3,py);c.moveTo(px,py-3);c.lineTo(px,py+3);c.stroke();}}
+  else if(el==='electric'){c.strokeStyle='#ffe76a';c.lineWidth=1.6;for(let i=0;i<5;i++){const ang=i*1.26+Math.floor(t*12)*.7,r1=6,r2=22;c.beginPath();c.moveTo(x+Math.cos(ang)*r1,y+Math.sin(ang)*r1*.4);c.lineTo(x+Math.cos(ang+.25)*14,y+Math.sin(ang+.25)*6);c.lineTo(x+Math.cos(ang)*r2,y+Math.sin(ang)*r2*.4);c.stroke();}}
+  else if(el==='mud'){c.fillStyle='#67472f';c.beginPath();c.ellipse(x,y,24+t*12,8.5+t*3.5,0,0,Math.PI*2);c.fill();c.strokeStyle='#b89a6d';c.lineWidth=1.3;c.beginPath();c.ellipse(x,y,14+t*16,5+t*4.5,0,0,Math.PI*1.7);c.stroke();}
+  else if(el==='water'){const r=12+t*22;c.strokeStyle='#b4f4ff';c.lineWidth=1.5;c.beginPath();c.ellipse(x,y,r,r*.38,0,0,Math.PI*2);c.stroke();}
+  else if(el==='ground'||el==='rock'){c.strokeStyle='#38271a';c.lineWidth=1.8;for(let i=0;i<6;i++){const ang=i*1.05+.2,r1=6,r2=18+t*14;c.beginPath();c.moveTo(x+Math.cos(ang)*r1,y+Math.sin(ang)*r1*.4);c.lineTo(x+Math.cos(ang+.2)*r2*.6,y+Math.sin(ang+.2)*r2*.24);c.lineTo(x+Math.cos(ang)*r2,y+Math.sin(ang)*r2*.4);c.stroke();}for(let i=0;i<10;i++){const ang=i*.68,d=12+t*26;c.fillStyle=i%2?'#dfc491':'#7a5b3c';c.fillRect(x+Math.cos(ang)*d,y+Math.sin(ang)*d*.4-Math.sin(Math.min(1,t*2)*Math.PI)*10,3.5,3);}}
+  else if(el==='grass'){c.fillStyle='#a8ec7d';for(let i=0;i<7;i++){const ang=i*.92+t*2;c.beginPath();c.ellipse(x+Math.cos(ang)*18,y+Math.sin(ang)*7,4.2,1.8,ang,0,Math.PI*2);c.fill();}}
+  else{c.strokeStyle=e.color||'#d7dff0';c.lineWidth=1.5;c.beginPath();c.ellipse(x,y,17+t*13,6+t*4.5,0,0,Math.PI*2);c.stroke();}
   c.restore();return true;
  }
+ if(e.kind==='element-impact'&&e.element!=='mud'){const dx=e.to.x-e.from.x,dy=e.to.y-e.from.y,d=Math.max(1,Math.hypot(dx,dy));c.save();drawTypeMotif(c,e.element,e.to.x,e.to.y,dx,dy,dx/d,dy/d,Math.atan2(dy,dx),t,Math.min(1,(1-t)*5)*.85,e.color,true);c.restore();return true;}
  if(!['element-water','element-ice','element-grass','element-impact'].includes(e.kind))return false;
  c.save();const fade=Math.min(1,(1-t)*5),dx=e.to.x-e.from.x,dy=e.to.y-e.from.y,d=Math.max(1,Math.hypot(dx,dy)),nx=dx/d,ny=dy/d,head=Math.min(1,t*2.1),x=e.from.x+dx*head,y=e.from.y+dy*head,angle=Math.atan2(dy,dx);
  c.globalAlpha=fade;
@@ -42,16 +45,17 @@ export function drawElementalDuelFX(c,e,t){
   }else{for(let i=0;i<9;i++){const a=i*Math.PI/4.5+t*8,r=16+i%2*6;leaf(c,x+Math.cos(a)*r,y+Math.sin(a)*r*.65,5+i%2,angle+a,'#8ed76c');}c.fillStyle='#e9f8ad';c.globalAlpha=fade*.9;c.beginPath();c.arc(x,y,10,0,Math.PI*2);c.fill();}
  }else{
   // Each type leaves its own short impact signature, while damage stays in the engine.
-  const type=e.element||'normal',r=12+t*48;
-  for(let i=0;i<10;i++){const a=i*2.4,px=e.to.x+Math.cos(a)*r,py=e.to.y+Math.sin(a)*r*.55-Math.sin(t*Math.PI)*12;c.globalAlpha=fade*(1-t);
-   if(type==='grass')leaf(c,px,py,4+i%3,a+t*4,'#9eda70');
-   else if(type==='ice')shard(c,px,py,5+i%3,a+t*3);
-   else if(type==='water'){c.fillStyle='#b9f5ff';c.beginPath();c.ellipse(px,py,2,4,a,0,Math.PI*2);c.fill();}
-   else if(['fairy','steel'].includes(type)){c.strokeStyle=i%2?'#fff8d2':e.color;c.lineWidth=2;segment(c,{x:px-4,y:py},{x:px+4,y:py});segment(c,{x:px,y:py-4},{x:px,y:py+4});}
-   else if(['ghost','dark','psychic','poison'].includes(type)){c.strokeStyle=e.color;c.lineWidth=2;c.beginPath();c.ellipse(px,py,3+t*5,4+t*6,a,0,Math.PI*(type==='poison'?2:1.5));c.stroke();}
-   else if(['flying','bug'].includes(type)){c.strokeStyle=e.color;c.lineWidth=2;c.beginPath();c.arc(px,py,5+t*8,a,a+1.5);c.stroke();}
-   else if(type==='electric'){c.strokeStyle=e.color;c.lineWidth=1.8;c.beginPath();c.moveTo(px-5,py-4);c.lineTo(px+1,py);c.lineTo(px-2,py+3);c.lineTo(px+5,py+6);c.stroke();}
-   else{c.fillStyle=i%2?e.color:'#fff1cc';c.fillRect(px,py,type==='rock'||type==='ground'?4:2,type==='fire'?5:3);}
+  const type=e.element||'normal',r=14+t*60;
+  for(let i=0;i<14;i++){const a=i*1.85,px=e.to.x+Math.cos(a)*r,py=e.to.y+Math.sin(a)*r*.58-Math.sin(t*Math.PI)*16;c.globalAlpha=fade*(1-t*.85);
+   if(type==='grass')leaf(c,px,py,5+i%3,a+t*4.5,'#a6e676');
+   else if(type==='ice')shard(c,px,py,6+i%3,a+t*3.5);
+   else if(type==='mud'){c.fillStyle=i%3?'#7a5434':'#bd9b6d';c.beginPath();c.ellipse(px,py,3.5,4.8,a,0,Math.PI*2);c.fill();}
+   else if(type==='water'){c.fillStyle='#c4f8ff';c.beginPath();c.ellipse(px,py,2.6,5,a,0,Math.PI*2);c.fill();}
+   else if(['fairy','steel'].includes(type)){c.strokeStyle=i%2?'#fffbe0':e.color;c.lineWidth=2.3;segment(c,{x:px-5,y:py},{x:px+5,y:py});segment(c,{x:px,y:py-5},{x:px,y:py+5});}
+   else if(['ghost','dark','psychic','poison'].includes(type)){c.strokeStyle=e.color;c.lineWidth=2.3;c.beginPath();c.ellipse(px,py,4+t*6.5,5+t*7.5,a,0,Math.PI*(type==='poison'?2:1.5));c.stroke();}
+   else if(['flying','bug'].includes(type)){c.strokeStyle=e.color;c.lineWidth=2.2;c.beginPath();c.arc(px,py,6+t*10,a,a+1.65);c.stroke();}
+   else if(type==='electric'){c.strokeStyle=i%2?'#ffffff':e.color;c.lineWidth=2.1;c.beginPath();c.moveTo(px-6,py-5);c.lineTo(px+2,py);c.lineTo(px-2,py+4);c.lineTo(px+6,py+7);c.stroke();}
+   else{c.fillStyle=i%2?e.color:'#fff5d6';c.fillRect(px,py,type==='rock'||type==='ground'?4.8:2.8,type==='fire'?6:3.5);}
   }
  }
  c.restore();return true;

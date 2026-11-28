@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {app,document,frames} from './test-trainer-duel.mjs';
+const $=s=>document.querySelector(s),set=(s,value)=>{for(const o of $(s).querySelectorAll('option'))o.removeAttribute('selected');$(s).querySelector(`option[value="${value}"]`).setAttribute('selected','');};
+assert.equal($('#preview-move').querySelectorAll('option').length,205);assert($('#preview-attack').disabled);
+app.configureModeUI('trainer-duel');assert(!$('#preview-attack').disabled);
+const teams=app.view.fighters.map(p=>p.id),history=$('#history-list').textContent;
+set('#preview-move','flamethrower');set('#preview-side','1');$('#preview-attack').click();await frames(1);assert($('#preview-attack').disabled&&$('#start').disabled);assert(!$('#stop').disabled);
+$('#pause').onclick();const clock=app.view.clock;await frames(30);assert.equal(app.view.clock,clock);$('#pause').onclick();
+for(let i=0;i<100&&$('#preview-attack').disabled;i++)await frames(30);
+assert(!$('#preview-attack').disabled);assert($('#playback-label').textContent.includes('Preview complete'));assert.deepEqual(app.view.fighters.map(p=>p.id),teams);assert(app.view.fighters.every(p=>p.hp===p.max));assert.equal($('#history-list').textContent,history);assert($('#replay').disabled);
+set('#preview-outcome','dodge');$('#preview-attack').click();await frames(50);$('#stop').onclick();await frames(30);assert(!$('#preview-attack').disabled);assert(app.view.fighters.every(p=>p.hp===p.max));assert.equal(app.view.trainerRecall,null);
+app.configureModeUI('classic');assert($('#preview-attack').disabled);assert(!app.view.trainerMode);
+console.log('PASS: interactive 205-move preview with attacker/hit/dodge selection, live Pause/Stop, pristine matchup/history afterward and classic-mode gating.');

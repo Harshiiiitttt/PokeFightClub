@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {createCanvas} from '@napi-rs/canvas';
+import {view,studio} from './test-trainer-native.mjs';
+import {createFighter,moves} from '../dist/engine.js';
+import {choreographTrainerExchange} from '../dist/trainer-combat.js';
+import {beamClashPose,playTrainerBeamClash} from '../dist/duel-beam-clash.js';
+const cache=JSON.parse(fs.readFileSync('dist/pokemon.json','utf8')),audio={sfx(){},cry(){},duck(){},synth(){},dash(){},cue(){}},shots=[];
+function setup(){const fighters=[25,9].map((id,team)=>Object.assign(createFighter(cache[id],team,0),{trainerDuel:true,reserve:false,benched:false}));view.mount(fighters);view.referenceDuel=true;view.cinematic=true;view.canLowHpMega=()=>false;view.canMidEvolve=()=>false;for(const p of fighters){p.hp=p.max=1000;}fighters[0].pos={x:210,y:450};fighters[1].pos={x:330,y:650};fighters[1].options=[moves.find(m=>m.name==='ice-beam')];return fighters;}
+let [actor,target]=setup(),seen=false,brace=false,hits=0,strikes=0;const phases=new Set(),pushes=[];
+const wait=async ms=>{for(let i=0;i<Math.ceil(ms/1000*60);i++){view.draw(1/60);const s=view.duelBeamClash;if(!s)continue;seen=true;assert.equal(target.hp,1000,'Clash itself cannot apply phantom damage');const pose=beamClashPose(s,view);assert(pose.push>=0&&pose.push<=1);assert(Math.hypot(pose.a.x-view.mouth(actor,target).x,pose.a.y-view.mouth(actor,target).y)<.01);if(actor.clashLean||target.clashLean)brace=true;pushes.push(pose.push);const phase=pose.t<.14?'LAUNCH':pose.t<.45?'PRESSURE':pose.t<.72?'STRUGGLE':'BREAKTHROUGH';if(!phases.has(phase)&&(phase!=='BREAKTHROUGH'||pose.t>.9)){phases.add(phase);studio.renderCompositeFrame();const c=createCanvas(540,960);c.getContext('2d').drawImage(studio.canvas.native,0,0);shots.push({phase,canvas:c});}}};
+await choreographTrainerExchange({actor,target,move:moves.find(m=>m.name==='thunderbolt'),damage:40,mult:1,crit:false,dodge:false},{view,audio,wait,valid:()=>true,rng:()=>0,log(){},onDamage(n){hits++;assert.equal(n,40);},onStrike(){strikes++;}});
+assert(seen&&brace);assert.equal(phases.size,4);assert(Math.max(...pushes)>.95);assert(Math.min(...pushes)<.48);assert.equal(hits,1);assert.equal(strikes,1);assert.equal(target.hp,960);assert.equal(actor.hp,1000);assert.equal(view.duelBeamClash,null);assert.equal(actor.clashLean,0);assert.equal(target.clashLean,0);
+[actor,target]=setup();let valid=true;const result=await playTrainerBeamClash({actor,target,move:moves.find(m=>m.name==='thunderbolt'),color:'#ffe76a',counterColor:'#8ddfff'},{view,audio,wait:async()=>{valid=false;},valid:()=>valid,anticipate:async()=>true});assert.equal(result,false);assert.equal(view.duelBeamClash,null);assert.equal(actor.clashLean,0);assert.equal(target.hp,1000);
+const montage=createCanvas(2160,1000),c=montage.getContext('2d');c.fillStyle='#101820';c.fillRect(0,0,2160,1000);shots.forEach((s,i)=>{c.drawImage(s.canvas,i*540,40);c.fillStyle='#ead09b';c.font='bold 16px sans-serif';c.fillText(s.phase,i*540+20,27);});fs.writeFileSync('D:/pokemon-reference/beam-clash-v51.png',montage.toBuffer('image/png'));
+console.log('PASS: visible launch/pressure/struggle/breakthrough, live mouth anchors, bracing/skid motion, one true damage event, original damage budget and cancellation cleanup.');

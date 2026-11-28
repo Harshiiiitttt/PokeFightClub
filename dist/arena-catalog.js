@@ -1,8 +1,15 @@
+import {STADIUM_VENUES} from './stadium-venues.js?v=116';
+import {LIVING_ARENAS} from './living-arenas.js?v=116';
 export const arenaCatalog={
+ ...Object.fromEntries(Object.entries(STADIUM_VENUES).map(([id,p])=>[id,{name:p.name.toUpperCase(),label:p.name,image:id,mood:'crowd',material:'stone',weather:'✦ '+p.name.toUpperCase()+' · NEUTRAL FIELD',weatherEffect:'stadium',terrain:null,boostTypes:[],weakenTypes:[]}])),
+ 'battlegrounds':{name:'BATTLEGROUNDS LED STADIUM',label:'Battlegrounds LED Stadium',image:'battlegrounds',mood:'crowd',material:'stone',weather:'✦ LED ARENA · TOURNAMENT STAGE',weatherEffect:'stadium',terrain:null,boostTypes:[],weakenTypes:[]},
+ 'kalos-river':{name:'KALOS RIVER FORD',label:'Kalos River Ford',image:'kalos-river',mood:'mist',weather:'✦ FLOWING RIVER · NEUTRAL FIELD',weatherEffect:'stadium',terrain:null,boostTypes:[],weakenTypes:[]},
+ ...LIVING_ARENAS,
+ autumn:{name:'AUTUMN COURTYARD',label:'Autumn Courtyard',image:'autumn',mood:'dust',weather:'✦ AUTUMN WIND · NEUTRAL FIELD',weatherEffect:'stadium',terrain:null,boostTypes:[],weakenTypes:[]},
  spear:{name:'SPEAR PILLAR',label:'Spear Pillar',image:'spear',mood:'aether',weather:'✦ ANCIENT DRAGON SANCTUARY',weatherEffect:'distortion',terrain:'psychic',boostTypes:['dragon','steel'],weakenTypes:[]},
  coast:{name:'PRIMAL COAST',label:'Primal Coast',image:'coast',mood:'tide',weather:'✦ OCEAN SPRAY · WATER +30%',weatherEffect:'rain',terrain:null,boostTypes:['water'],weakenTypes:['fire']},
  eclipse:{name:'ECLIPSE ALTAR',label:'Eclipse Altar',image:'eclipse',mood:'eclipse',weather:'✦ ECLIPSE · GHOST/PSYCHIC +25%',weatherEffect:'aurora',terrain:'psychic',boostTypes:['ghost','psychic'],weakenTypes:[]},
- champion:{name:'CHAMPION STADIUM',label:'Champion Stadium',image:'champion',mood:'crowd',weather:'✦ CHAMPIONSHIP · NEUTRAL FIELD',weatherEffect:'stadium',terrain:null,boostTypes:[],weakenTypes:[]},
+ champion:{name:'CHAMPION ROOM',label:'Champion Room',image:'champion',mood:'crowd',weather:'✦ CHAMPIONSHIP · NEUTRAL FIELD',weatherEffect:'stadium',terrain:null,boostTypes:[],weakenTypes:[]},
  stadium:{name:'BARREN VALLEY',label:'Barren Valley',image:'rocky',mood:'dust',weather:'✦ SANDSTORM · ROCK/GROUND +20%',weatherEffect:'sandstorm',terrain:null,boostTypes:['rock','ground'],weakenTypes:[],chipImmune:['rock','ground','steel'],chipLabel:'Sandstorm'},
  forest:{name:'DUSK FOREST',label:'Dusk Forest',image:'forest',mood:'fireflies',weather:'✦ GRASSY TERRAIN · GRASS +25%',weatherEffect:'mist',terrain:'grassy',boostTypes:['grass','bug'],weakenTypes:[],healTypes:['grass']},
  volcano:{name:'DARK CRATER',label:'Dark Crater',image:'volcano',mood:'embers',weather:'✦ HARSH SUNLIGHT · FIRE +35%',weatherEffect:'sun',terrain:null,boostTypes:['fire'],weakenTypes:['water']},

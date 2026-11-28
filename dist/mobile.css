@@ -1,0 +1,110 @@
+/* Keep the battle fixed to the visible viewport, with scrolling inside panels. */
+body { min-height: 0; height: 100vh; height: 100dvh; }
+
+#open-studio-mobile { display: none; }
+
+@media (max-width: 1000px) {
+  body {
+    --topbar-height: calc(52px + env(safe-area-inset-top, 0px));
+    grid-template-rows: var(--topbar-height) minmax(0, 1fr);
+  }
+  .topbar {
+    height: var(--topbar-height);
+    padding: env(safe-area-inset-top, 0px) max(10px, env(safe-area-inset-right, 0px)) 0 max(10px, env(safe-area-inset-left, 0px));
+  }
+  main {
+    padding: 6px max(8px, env(safe-area-inset-right, 0px)) max(6px, env(safe-area-inset-bottom, 0px)) max(8px, env(safe-area-inset-left, 0px));
+  }
+  .room-heading { gap: 6px; margin-bottom: 6px; }
+  .room-title h1 { font-size: clamp(15px, 4vw, 22px); }
+  .room-actions { gap: 4px; }
+  .room-button, .topbar .icon-button, .panel-close { min-height: 44px; min-width: 44px; }
+  .room-button { padding-inline: 8px; }
+  .panel-backdrop { inset: 0; }
+
+  .settings-open .setup, .commentary-open .below-stage {
+    top: calc(var(--topbar-height) + 6px);
+    left: max(8px, env(safe-area-inset-left, 0px));
+    right: max(8px, env(safe-area-inset-right, 0px));
+    bottom: max(8px, env(safe-area-inset-bottom, 0px));
+    width: auto;
+    max-width: 480px;
+    margin: 0;
+  }
+  .commentary-open .below-stage { left: auto; width: min(480px, calc(100% - 16px)); }
+  .setup { padding: 12px; }
+  .setup > .panel-title { margin-bottom: 6px; }
+  .setup-tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-bottom: 8px; }
+  .setup-tabs button { height: 44px; font-size: 12px; }
+  .setup-pane, #pokemon-grid { -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+  .setup :is(button, select, summary, .toggle-row), #picker :is(button, select) { min-height: 44px; }
+  .setup :is(select, input:not([type=checkbox]):not([type=range])), #picker :is(input, select) { font-size: 16px; min-width: 0; }
+  .control-field, .control-grid-2 > * { min-width: 0; }
+
+  /* Group the viewing controls in one row so the portrait stage gets more room. */
+  .theater { position: relative; padding-bottom: 50px; }
+  .theater .theater-header { min-height: 26px; flex-basis: 26px; }
+  .theater .portrait-tools {
+    position: absolute; left: 6px; bottom: 0; z-index: 2;
+    width: auto; min-height: 0; padding: 2px 0; gap: 4px;
+    background: transparent; border: 0;
+  }
+  .portrait-tools > span, .playback-state, .playback button span { display: none; }
+  .theater .playback {
+    position: absolute; inset: auto 0 0;
+    min-height: 50px; padding: 2px 5px; justify-content: flex-end;
+  }
+  .theater .playback > div:last-child { gap: 3px; }
+  .playback button, .portrait-tools button { min-width: 44px; min-height: 44px; }
+  .portrait-tools button { border-radius: 6px; padding: 0 6px; }
+  #open-studio-mobile { display: inline-block; }
+  #stage-start, #rematch, .result-secondary-actions button { min-height: 44px; }
+  .result-reel-card { max-height: 100%; overflow-y: auto; overscroll-behavior: contain; }
+
+  #picker[open] {
+    position: fixed; inset: var(--picker-top, 0px) 0 auto;
+    margin: 0 auto; border-radius: 0;
+    width: 100%; max-width: 560px;
+    height: 100dvh; height: var(--picker-height, 100dvh); max-height: none;
+    padding: max(10px, env(safe-area-inset-top, 0px)) max(10px, env(safe-area-inset-right, 0px)) max(8px, env(safe-area-inset-bottom, 0px)) max(10px, env(safe-area-inset-left, 0px));
+    overflow-y: auto; overscroll-behavior: contain;
+  }
+  .picker-header h2 { margin: 0 0 8px; font-size: 21px; }
+  .picker-header .eyebrow, .picker-note { display: none; }
+  .search-wrap { min-height: 44px; }
+  .picker-filters { margin: 6px 0; gap: 4px; }
+  .picker-filters button { padding: 3px 6px; }
+  .picker-filters #picker-context { display: none; }
+  .picker-advanced-filters { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; margin-bottom: 6px; }
+  #pokemon-grid { min-height: min(88px, 24vh); grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .picker-footer { margin-top: 4px; }
+
+  body.clean-mode .theater, .theater:fullscreen { padding: 0; }
+  body.clean-mode .theater .portrait-tools {
+    position: fixed; inset: max(4px, env(safe-area-inset-top, 0px)) max(4px, env(safe-area-inset-right, 0px)) auto auto;
+    background: #101722db; opacity: 1; border: 1px solid #34455a;
+  }
+  .clean-mode #open-studio-mobile, .theater:fullscreen #open-studio-mobile { display: none; }
+  .clean-mode .stage-viewport, .theater:fullscreen .stage-viewport {
+    padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+  }
+  .theater:fullscreen .playback { position: fixed; inset: auto auto max(5px, env(safe-area-inset-bottom, 0px)) 50%; width: min(220px, 90vw); }
+  button, summary { touch-action: manipulation; }
+}
+
+@media (max-width: 430px) {
+  .room-title { display: none; }
+  .room-actions { width: 100%; }
+  .room-actions .room-button:not(.credits-button) { flex: 1; }
+}
+
+@media (max-width: 1000px) and (orientation: landscape) and (max-height: 500px) {
+  body { --topbar-height: calc(44px + env(safe-area-inset-top, 0px)); }
+  main { display: grid; grid-template-columns: 134px minmax(0, 1fr); gap: 6px; }
+  .room-heading, .room-actions { flex-direction: column; align-items: stretch; justify-content: flex-start; }
+  .room-title { display: none; }
+  .room-button { flex: none; }
+  .theater .theater-header { display: none; }
+  #picker[open] { max-width: 720px; }
+  #pokemon-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}

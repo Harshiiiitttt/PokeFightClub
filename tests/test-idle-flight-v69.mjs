@@ -1,0 +1,28 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {createCanvas,Image as NativeImage} from '@napi-rs/canvas';
+import {view,studio} from './test-trainer-native.mjs';
+import {createFighter} from '../dist/engine.js';
+import {hasAirborneIdle,updateIdleFlight,flightShadow} from '../dist/idle-flight.js';
+import {trainerSpriteRect} from '../dist/trainer-duel.js';
+import {stampImpactCrater} from '../dist/impact-craters.js';
+const cache=JSON.parse(fs.readFileSync('dist/pokemon.json'));
+for(const id of [6,18,149,164,722])assert(!hasAirborneIdle({...view,style:'pmd',images:new Proxy({},{get:()=>({width:100})})},{id,types:['flying']}),'Standing native idle stays grounded: '+id);
+for(const id of [130,144,169,227,249,373,384,468,663])assert(hasAirborneIdle(view,{id,types:['flying']}),'Airborne idle: '+id);
+assert(!hasAirborneIdle(view,{id:144,types:['ice']}));
+assert.equal(hasAirborneIdle({pmd:{'mega-6':{idleFlight:true}}},{id:6,mega:true,types:['flying']}),true,'Form-specific metadata takes priority');
+const f=[144,18].map((id,team)=>Object.assign(createFighter(cache[id],team,0),{trainerDuel:true,reserve:false,benched:false}));
+for(const id of [144,18])for(const anim of Object.values(view.pmd[id]?.anims||{})){const image=new NativeImage();image.src=fs.readFileSync('dist/assets/'+anim.path);view.images['pmd-'+id+'-'+anim.name]=image;}
+view.mount(f);view.referenceDuel=true;view.cinematic=true;view.clock=2;view.stage.querySelector('#intro-overlay').classList.add('hidden');view.stage.querySelector('#result').classList.add('hidden');f[0].pos={x:170,y:430};f[1].pos={x:365,y:620};view.draw(0);
+const [bird,standing]=f;assert(bird.idleFlight);assert(bird.aerialLift>=10.85&&bird.aerialLift<=13.15);assert.equal(standing.aerialLift,0);assert.equal(flightShadow(bird).scale,.56);
+assert(Math.abs(parseFloat(bird.el.style.top)-(bird.pos.y-bird.aerialLift)/960*100)<.001,'Final live placement retains hover');
+const rect=trainerSpriteRect(bird),lift=bird.aerialLift;bird.aerialLift=0;assert.equal(rect.y,trainerSpriteRect(bird).y-lift);bird.aerialLift=lift;
+const shadow=bird.el.querySelector('i');assert(shadow.style.transform.includes('scale(0.560)'));assert(shadow.style.transform.includes('translateY('));
+const count=view.effects.filter(e=>e.kind==='impact-crater').length;stampImpactCrater(view,bird.pos,1,bird);assert.equal(view.craters?.length||0,count,'Airborne idle cannot stamp a crater');
+bird.aerialMotion={from:lift,to:70,start:view.clock,duration:.2};view.clock+=.2;view.updateSprites();assert.equal(bird.aerialLift,70);assert(!bird.idleFlight);view.clock+=.1;view.updateSprites();assert.equal(bird.aerialLift,70,'Explicit airborne hold is preserved');
+bird.aerialLift=0;view.floodCarry={riders:[bird]};updateIdleFlight(view,bird);assert(!bird.idleFlight);assert.equal(bird.aerialLift,0);view.floodCarry=null;
+view.cinematic=false;updateIdleFlight(view,bird);assert.equal(bird.aerialLift,12);view.clock+=1;updateIdleFlight(view,bird);assert.equal(bird.aerialLift,12,'Reduced motion has no bob');view.cinematic=true;
+bird.hp=0;updateIdleFlight(view,bird);assert.equal(bird.aerialLift,0);assert(!bird.idleFlight);bird.hp=bird.max;view.draw(0);
+studio.renderCompositeFrame();const shot=createCanvas(540,960);shot.getContext('2d').drawImage(studio.canvas.native,0,0);fs.writeFileSync('D:/pokemon-reference/idle-flight-v69.png',shot.toBuffer('image/png'));
+view.trainerMode=false;updateIdleFlight(view,bird);assert(!bird.idleFlight);assert.equal(bird.aerialLift,0,'Other modes retain their original posture');
+console.log('PASS: airborne/standing asset posture, form override, subtle hover, smaller anchored shadow, matching live/Studio lift, aerial move ownership, Surf suppression, faint cleanup, reduced motion and classic isolation.');

@@ -1,6 +1,6 @@
-import {spriteKey} from './sprite-form.js?v=32';
-import {formAssetUrl} from './form-art.js?v=32';
-import {spriteCandidates} from './classic-sprites.js?v=32';
+import {spriteKey} from './sprite-form.js?v=116';
+import {formAssetUrl} from './form-art.js?v=116';
+import {spriteCandidates} from './classic-sprites.js?v=116';
 export function ensureTrainerPortrait(view,p){
  const form=spriteKey(p),key='hud-portrait-'+form;if(view.images[key])return view.images[key];
  view.trainerPortraitRequests??=new Map();

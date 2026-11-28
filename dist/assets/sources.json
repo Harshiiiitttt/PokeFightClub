@@ -7910,5 +7910,2031 @@
   {
     "file": "pmd/537/credits.txt",
     "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0537/credits.txt"
+  },
+  {
+    "file": "overworld/emerald-kit.png",
+    "source": "https://github.com/pret/pokeemerald/tree/master/data/tilesets/primary/general",
+    "notes": "Decoded Emerald metatiles and native palettes; ground palette variants and transparent foliage/prop crops. Rebuild with npm run build:environments."
+  },
+  {
+    "file": "terrain/rocks-cc0.png",
+    "source": "https://opengameart.org/content/rocks-rework",
+    "download": "https://opengameart.org/sites/default/files/rocks_8.png",
+    "license": "CC0 1.0",
+    "authors": "patvanmackelberg & Jordan Irwin (AntumDeluge)",
+    "notes": "Textured pixel rock sheet; cropped and tinted at runtime for destructible stones and rubble."
+  },
+  {
+    "file": "terrain/crater-noise-cc0.png",
+    "source": "https://opengameart.org/content/noise-texture-pack-craters-1-256x256png",
+    "license": "CC0 1.0",
+    "authors": "Screaming Brain Studios",
+    "notes": "Crater-noise texture used as a floor-colored grain mask inside irregular impact marks."
+  },
+  {
+    "file": "terrain/crater-basin-cc0.png",
+    "source": "https://kenney.nl/assets/tower-defense-top-down",
+    "license": "CC0 1.0",
+    "authors": "Kenney",
+    "notes": "Crater alpha mask, distorted and textured with local floor color; persists until match reset."
+  },
+  {
+    "file": "terrain/crater-rubble-cc0.png",
+    "source": "https://kenney.nl/assets/tower-defense-top-down",
+    "license": "CC0 1.0",
+    "authors": "Kenney",
+    "notes": "Crater alpha mask, distorted and textured with local floor color; persists until match reset."
+  },
+  {
+    "file": "classic/front/310.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/310.png"
+  },
+  {
+    "file": "classic/front/82.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/82.png"
+  },
+  {
+    "file": "classic/front/365.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/365.png"
+  },
+  {
+    "file": "classic/front/68.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/68.png"
+  },
+  {
+    "file": "classic/front/356.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/356.png"
+  },
+  {
+    "file": "classic/front/95.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/95.png"
+  },
+  {
+    "file": "classic/back/310.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/310.png"
+  },
+  {
+    "file": "classic/back/82.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/82.png"
+  },
+  {
+    "file": "classic/back/68.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/68.png"
+  },
+  {
+    "file": "classic/back/365.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/365.png"
+  },
+  {
+    "file": "classic/back/356.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/356.png"
+  },
+  {
+    "file": "classic/back/95.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/95.png"
+  },
+  {
+    "file": "audio/310.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/310.ogg"
+  },
+  {
+    "file": "audio/82.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/82.ogg"
+  },
+  {
+    "file": "audio/68.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/68.ogg"
+  },
+  {
+    "file": "audio/356.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/356.ogg"
+  },
+  {
+    "file": "audio/95.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/95.ogg"
+  },
+  {
+    "file": "audio/365.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/365.ogg"
+  },
+  {
+    "file": "pmd/310/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0310/AnimData.xml"
+  },
+  {
+    "file": "pmd/82/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0082/AnimData.xml"
+  },
+  {
+    "file": "pmd/310/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0310/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/82/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0082/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/68/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0068/AnimData.xml"
+  },
+  {
+    "file": "pmd/95/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0095/AnimData.xml"
+  },
+  {
+    "file": "pmd/365/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0365/AnimData.xml"
+  },
+  {
+    "file": "pmd/356/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0356/AnimData.xml"
+  },
+  {
+    "file": "pmd/310/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0310/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/82/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0082/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/68/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0068/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/95/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0095/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/356/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0356/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/365/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0365/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/310/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0310/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/82/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0082/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/68/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0068/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/356/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0356/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/365/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0365/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/95/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0095/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/310/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0310/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/82/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0082/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/68/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0068/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/356/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0356/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/365/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0365/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/82/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0082/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/68/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0068/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/356/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0356/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/365/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0365/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/310/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0310/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/82/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0082/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/68/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0068/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/356/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0356/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/365/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0365/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/310/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0310/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/82/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0082/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/68/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0068/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/95/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0095/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/356/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0356/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/365/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0365/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/310/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0310/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/68/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0068/Normal.png"
+  },
+  {
+    "file": "pmd/82/SpAttack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0082/SpAttack-Anim.png"
+  },
+  {
+    "file": "pmd/95/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0095/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/356/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0356/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/365/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0365/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/310/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0310/Normal.png"
+  },
+  {
+    "file": "pmd/82/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0082/Normal.png"
+  },
+  {
+    "file": "pmd/68/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0068/credits.txt"
+  },
+  {
+    "file": "pmd/95/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0095/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/356/SpAttack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0356/SpAttack-Anim.png"
+  },
+  {
+    "file": "pmd/365/RearUp-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0365/RearUp-Anim.png"
+  },
+  {
+    "file": "pmd/310/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0310/credits.txt"
+  },
+  {
+    "file": "pmd/82/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0082/credits.txt"
+  },
+  {
+    "file": "pmd/95/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0095/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/365/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0365/Normal.png"
+  },
+  {
+    "file": "pmd/356/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0356/Normal.png"
+  },
+  {
+    "file": "pmd/95/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0095/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/356/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0356/credits.txt"
+  },
+  {
+    "file": "pmd/365/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0365/credits.txt"
+  },
+  {
+    "file": "classic/front/110.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/110.png"
+  },
+  {
+    "file": "classic/front/97.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/97.png"
+  },
+  {
+    "file": "pmd/95/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0095/Normal.png"
+  },
+  {
+    "file": "classic/front/62.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/62.png"
+  },
+  {
+    "file": "classic/front/133.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/133.png"
+  },
+  {
+    "file": "classic/back/110.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/110.png"
+  },
+  {
+    "file": "classic/back/97.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/97.png"
+  },
+  {
+    "file": "classic/front/162.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/162.png"
+  },
+  {
+    "file": "pmd/95/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0095/credits.txt"
+  },
+  {
+    "file": "classic/back/62.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/62.png"
+  },
+  {
+    "file": "audio/110.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/110.ogg"
+  },
+  {
+    "file": "audio/97.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/97.ogg"
+  },
+  {
+    "file": "classic/back/133.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/133.png"
+  },
+  {
+    "file": "classic/back/162.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/162.png"
+  },
+  {
+    "file": "audio/62.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/62.ogg"
+  },
+  {
+    "file": "pmd/110/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0110/AnimData.xml"
+  },
+  {
+    "file": "pmd/97/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0097/AnimData.xml"
+  },
+  {
+    "file": "audio/162.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/162.ogg"
+  },
+  {
+    "file": "audio/133.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/133.ogg"
+  },
+  {
+    "file": "pmd/110/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0110/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/97/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0097/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/62/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0062/AnimData.xml"
+  },
+  {
+    "file": "pmd/162/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0162/AnimData.xml"
+  },
+  {
+    "file": "pmd/133/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0133/AnimData.xml"
+  },
+  {
+    "file": "pmd/110/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0110/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/62/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0062/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/97/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0097/Walk-Anim.png"
+  },
+  {
+    "file": "classic/front/194.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/194.png"
+  },
+  {
+    "file": "pmd/162/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0162/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/133/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0133/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/97/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0097/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/62/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0062/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/110/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0110/Attack-Anim.png"
+  },
+  {
+    "file": "classic/back/194.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/194.png"
+  },
+  {
+    "file": "pmd/162/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0162/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/133/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0133/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/97/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0097/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/110/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0110/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/62/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0062/Attack-Anim.png"
+  },
+  {
+    "file": "audio/194.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/194.ogg"
+  },
+  {
+    "file": "pmd/162/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0162/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/133/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0133/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/97/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0097/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/62/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0062/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/110/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0110/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/194/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0194/AnimData.xml"
+  },
+  {
+    "file": "pmd/162/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0162/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/133/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0133/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/62/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0062/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/97/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0097/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/110/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0110/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/194/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0194/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/162/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0162/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/133/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0133/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/97/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0097/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/62/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0062/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/110/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0110/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/133/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0133/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/194/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0194/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/162/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0162/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/62/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0062/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/97/SpAttack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0097/SpAttack-Anim.png"
+  },
+  {
+    "file": "pmd/110/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0110/Normal.png"
+  },
+  {
+    "file": "pmd/162/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0162/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/194/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0194/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/133/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0133/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/62/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0062/Normal.png"
+  },
+  {
+    "file": "pmd/97/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0097/Normal.png"
+  },
+  {
+    "file": "pmd/110/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0110/credits.txt"
+  },
+  {
+    "file": "pmd/194/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0194/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/162/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0162/Normal.png"
+  },
+  {
+    "file": "pmd/133/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0133/Normal.png"
+  },
+  {
+    "file": "pmd/97/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0097/credits.txt"
+  },
+  {
+    "file": "pmd/62/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0062/credits.txt"
+  },
+  {
+    "file": "pmd/194/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0194/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/133/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0133/credits.txt"
+  },
+  {
+    "file": "pmd/162/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0162/credits.txt"
+  },
+  {
+    "file": "classic/front/212.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/212.png"
+  },
+  {
+    "file": "classic/front/196.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/196.png"
+  },
+  {
+    "file": "classic/front/330.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/330.png"
+  },
+  {
+    "file": "pmd/194/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0194/Sleep-Anim.png"
+  },
+  {
+    "file": "classic/back/212.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/212.png"
+  },
+  {
+    "file": "classic/front/232.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/232.png"
+  },
+  {
+    "file": "classic/back/196.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/196.png"
+  },
+  {
+    "file": "pmd/194/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0194/Charge-Anim.png"
+  },
+  {
+    "file": "classic/back/330.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/330.png"
+  },
+  {
+    "file": "classic/front/157.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/157.png"
+  },
+  {
+    "file": "audio/212.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/212.ogg"
+  },
+  {
+    "file": "audio/196.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/196.ogg"
+  },
+  {
+    "file": "pmd/194/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0194/Normal.png"
+  },
+  {
+    "file": "audio/330.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/330.ogg"
+  },
+  {
+    "file": "classic/back/232.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/232.png"
+  },
+  {
+    "file": "classic/back/157.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/157.png"
+  },
+  {
+    "file": "pmd/212/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0212/AnimData.xml"
+  },
+  {
+    "file": "pmd/194/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0194/credits.txt"
+  },
+  {
+    "file": "pmd/196/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0196/AnimData.xml"
+  },
+  {
+    "file": "audio/157.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/157.ogg"
+  },
+  {
+    "file": "audio/232.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/232.ogg"
+  },
+  {
+    "file": "pmd/212/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0212/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/196/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0196/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/330/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0330/AnimData.xml"
+  },
+  {
+    "file": "pmd/157/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0157/AnimData.xml"
+  },
+  {
+    "file": "pmd/330/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0330/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/212/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0212/Walk-Anim.png"
+  },
+  {
+    "file": "classic/front/181.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/181.png"
+  },
+  {
+    "file": "pmd/196/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0196/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/232/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0232/AnimData.xml"
+  },
+  {
+    "file": "pmd/157/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0157/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/212/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0212/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/330/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0330/Walk-Anim.png"
+  },
+  {
+    "file": "classic/back/181.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/181.png"
+  },
+  {
+    "file": "pmd/196/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0196/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/232/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0232/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/157/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0157/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/212/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0212/Shoot-Anim.png"
+  },
+  {
+    "file": "audio/181.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/181.ogg"
+  },
+  {
+    "file": "pmd/330/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0330/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/232/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0232/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/196/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0196/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/212/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0212/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/196/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0196/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/232/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0232/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/330/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0330/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/157/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0157/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/181/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0181/AnimData.xml"
+  },
+  {
+    "file": "pmd/212/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0212/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/181/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0181/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/232/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0232/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/330/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0330/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/157/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0157/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/196/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0196/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/212/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0212/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/181/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0181/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/157/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0157/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/196/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0196/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/330/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0330/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/232/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0232/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/212/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0212/Normal.png"
+  },
+  {
+    "file": "pmd/181/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0181/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/157/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0157/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/196/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0196/Normal.png"
+  },
+  {
+    "file": "pmd/330/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0330/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/232/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0232/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/212/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0212/credits.txt"
+  },
+  {
+    "file": "pmd/330/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0330/Normal.png"
+  },
+  {
+    "file": "pmd/157/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0157/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/196/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0196/credits.txt"
+  },
+  {
+    "file": "pmd/232/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0232/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/181/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0181/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/157/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0157/Normal.png"
+  },
+  {
+    "file": "pmd/232/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0232/Normal.png"
+  },
+  {
+    "file": "pmd/330/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0330/credits.txt"
+  },
+  {
+    "file": "classic/front/286.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/286.png"
+  },
+  {
+    "file": "classic/back/286.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/286.png"
+  },
+  {
+    "file": "classic/front/160.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/160.png"
+  },
+  {
+    "file": "pmd/181/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0181/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/157/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0157/credits.txt"
+  },
+  {
+    "file": "pmd/232/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0232/credits.txt"
+  },
+  {
+    "file": "audio/286.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/286.ogg"
+  },
+  {
+    "file": "pmd/181/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0181/Sleep-Anim.png"
+  },
+  {
+    "file": "classic/back/160.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/160.png"
+  },
+  {
+    "file": "classic/front/471.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iv/platinum/471.png"
+  },
+  {
+    "file": "classic/front/473.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iv/platinum/473.png"
+  },
+  {
+    "file": "audio/160.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/160.ogg"
+  },
+  {
+    "file": "pmd/181/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0181/Charge-Anim.png"
+  },
+  {
+    "file": "classic/back/471.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/back/471.png"
+  },
+  {
+    "file": "classic/back/473.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/back/473.png"
+  },
+  {
+    "file": "pmd/286/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0286/AnimData.xml"
+  },
+  {
+    "file": "pmd/160/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0160/AnimData.xml"
+  },
+  {
+    "file": "pmd/181/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0181/Normal.png"
+  },
+  {
+    "file": "classic/front/571.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/571.png"
+  },
+  {
+    "file": "audio/471.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/471.ogg"
+  },
+  {
+    "file": "pmd/286/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0286/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/160/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0160/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/181/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0181/credits.txt"
+  },
+  {
+    "file": "classic/back/571.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/back/571.png"
+  },
+  {
+    "file": "pmd/286/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0286/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/471/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0471/AnimData.xml"
+  },
+  {
+    "file": "pmd/160/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0160/Walk-Anim.png"
+  },
+  {
+    "file": "audio/473.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/473.ogg"
+  },
+  {
+    "file": "audio/571.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/571.ogg"
+  },
+  {
+    "file": "pmd/471/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0471/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/286/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0286/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/160/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0160/Attack-Anim.png"
+  },
+  {
+    "file": "classic/front/609.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/609.png"
+  },
+  {
+    "file": "pmd/473/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0473/AnimData.xml"
+  },
+  {
+    "file": "pmd/571/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0571/AnimData.xml"
+  },
+  {
+    "file": "pmd/471/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0471/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/286/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0286/Shoot-Anim.png"
+  },
+  {
+    "file": "classic/back/609.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/back/609.png"
+  },
+  {
+    "file": "pmd/160/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0160/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/473/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0473/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/571/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0571/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/471/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0471/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/286/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0286/Hurt-Anim.png"
+  },
+  {
+    "file": "audio/609.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/609.ogg"
+  },
+  {
+    "file": "pmd/160/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0160/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/473/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0473/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/571/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0571/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/286/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0286/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/471/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0471/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/609/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0609/AnimData.xml"
+  },
+  {
+    "file": "pmd/160/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0160/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/286/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0286/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/571/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0571/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/471/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0471/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/473/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0473/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/160/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0160/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/609/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0609/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/286/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0286/Normal.png"
+  },
+  {
+    "file": "pmd/471/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0471/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/571/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0571/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/473/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0473/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/609/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0609/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/160/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0160/Normal.png"
+  },
+  {
+    "file": "pmd/286/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0286/credits.txt"
+  },
+  {
+    "file": "pmd/471/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0471/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/571/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0571/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/473/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0473/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/609/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0609/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/471/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0471/Normal.png"
+  },
+  {
+    "file": "pmd/571/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0571/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/160/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0160/credits.txt"
+  },
+  {
+    "file": "pmd/473/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0473/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/609/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0609/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/571/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0571/Charge-Anim.png"
+  },
+  {
+    "file": "classic/front/635.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/635.png"
+  },
+  {
+    "file": "pmd/471/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0471/credits.txt"
+  },
+  {
+    "file": "pmd/473/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0473/Charge-Anim.png"
+  },
+  {
+    "file": "classic/front/34.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/34.png"
+  },
+  {
+    "file": "pmd/609/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0609/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/571/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0571/Normal.png"
+  },
+  {
+    "file": "classic/back/635.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/back/635.png"
+  },
+  {
+    "file": "pmd/473/RearUp-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0473/RearUp-Anim.png"
+  },
+  {
+    "file": "classic/front/31.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/31.png"
+  },
+  {
+    "file": "classic/back/34.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/34.png"
+  },
+  {
+    "file": "pmd/609/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0609/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/571/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0571/credits.txt"
+  },
+  {
+    "file": "audio/635.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/635.ogg"
+  },
+  {
+    "file": "pmd/473/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0473/Normal.png"
+  },
+  {
+    "file": "audio/34.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/34.ogg"
+  },
+  {
+    "file": "classic/back/31.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/31.png"
+  },
+  {
+    "file": "pmd/609/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0609/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/635/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0635/AnimData.xml"
+  },
+  {
+    "file": "pmd/473/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0473/credits.txt"
+  },
+  {
+    "file": "pmd/34/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0034/AnimData.xml"
+  },
+  {
+    "file": "audio/31.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/31.ogg"
+  },
+  {
+    "file": "pmd/635/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0635/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/609/Emit-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0609/Emit-Anim.png"
+  },
+  {
+    "file": "classic/front/51.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/51.png"
+  },
+  {
+    "file": "classic/front/53.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/53.png"
+  },
+  {
+    "file": "pmd/34/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0034/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/635/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0635/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/31/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0031/AnimData.xml"
+  },
+  {
+    "file": "pmd/609/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0609/Normal.png"
+  },
+  {
+    "file": "classic/back/51.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/51.png"
+  },
+  {
+    "file": "classic/back/53.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/53.png"
+  },
+  {
+    "file": "pmd/34/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0034/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/635/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0635/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/31/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0031/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/609/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0609/credits.txt"
+  },
+  {
+    "file": "audio/51.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/51.ogg"
+  },
+  {
+    "file": "audio/53.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/53.ogg"
+  },
+  {
+    "file": "pmd/34/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0034/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/31/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0031/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/635/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0635/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/51/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0051/AnimData.xml"
+  },
+  {
+    "file": "pmd/31/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0031/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/635/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0635/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/53/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0053/AnimData.xml"
+  },
+  {
+    "file": "pmd/34/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0034/Shoot-Anim.png"
+  },
+  {
+    "file": "classic/front/272.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/272.png"
+  },
+  {
+    "file": "pmd/51/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0051/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/635/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0635/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/34/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0034/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/31/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0031/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/53/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0053/Idle-Anim.png"
+  },
+  {
+    "file": "classic/back/272.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/272.png"
+  },
+  {
+    "file": "pmd/51/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0051/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/635/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0635/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/34/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0034/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/53/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0053/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/31/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0031/Hurt-Anim.png"
+  },
+  {
+    "file": "audio/272.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/272.ogg"
+  },
+  {
+    "file": "pmd/51/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0051/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/635/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0635/Normal.png"
+  },
+  {
+    "file": "pmd/53/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0053/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/34/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0034/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/31/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0031/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/51/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0051/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/272/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0272/AnimData.xml"
+  },
+  {
+    "file": "pmd/635/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0635/credits.txt"
+  },
+  {
+    "file": "pmd/53/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0053/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/34/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0034/Normal.png"
+  },
+  {
+    "file": "pmd/31/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0031/Charge-Anim.png"
+  },
+  {
+    "file": "classic/front/73.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/73.png"
+  },
+  {
+    "file": "pmd/51/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0051/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/272/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0272/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/31/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0031/Normal.png"
+  },
+  {
+    "file": "pmd/53/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0053/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/34/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0034/credits.txt"
+  },
+  {
+    "file": "pmd/272/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0272/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/51/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0051/Sleep-Anim.png"
+  },
+  {
+    "file": "classic/back/73.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/73.png"
+  },
+  {
+    "file": "pmd/53/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0053/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/31/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0031/credits.txt"
+  },
+  {
+    "file": "classic/front/127.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/127.png"
+  },
+  {
+    "file": "pmd/51/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0051/Normal.png"
+  },
+  {
+    "file": "pmd/272/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0272/Attack-Anim.png"
+  },
+  {
+    "file": "audio/73.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/73.ogg"
+  },
+  {
+    "file": "pmd/53/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0053/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/51/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0051/credits.txt"
+  },
+  {
+    "file": "pmd/272/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0272/Shoot-Anim.png"
+  },
+  {
+    "file": "classic/back/127.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/127.png"
+  },
+  {
+    "file": "pmd/53/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0053/Normal.png"
+  },
+  {
+    "file": "pmd/73/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0073/AnimData.xml"
+  },
+  {
+    "file": "classic/front/637.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/637.png"
+  },
+  {
+    "file": "pmd/272/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0272/Hurt-Anim.png"
+  },
+  {
+    "file": "audio/127.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/127.ogg"
+  },
+  {
+    "file": "classic/front/454.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iv/platinum/454.png"
+  },
+  {
+    "file": "pmd/73/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0073/Idle-Anim.png"
+  },
+  {
+    "file": "classic/back/637.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/back/637.png"
+  },
+  {
+    "file": "pmd/272/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0272/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/53/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0053/credits.txt"
+  },
+  {
+    "file": "pmd/127/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0127/AnimData.xml"
+  },
+  {
+    "file": "pmd/73/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0073/Walk-Anim.png"
+  },
+  {
+    "file": "classic/back/454.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/back/454.png"
+  },
+  {
+    "file": "pmd/272/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0272/Charge-Anim.png"
+  },
+  {
+    "file": "audio/637.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/637.ogg"
+  },
+  {
+    "file": "pmd/127/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0127/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/73/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0073/Attack-Anim.png"
+  },
+  {
+    "file": "audio/454.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/454.ogg"
+  },
+  {
+    "file": "pmd/272/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0272/Normal.png"
+  },
+  {
+    "file": "pmd/127/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0127/Walk-Anim.png"
+  },
+  {
+    "file": "classic/front/36.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/36.png"
+  },
+  {
+    "file": "pmd/637/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0637/AnimData.xml"
+  },
+  {
+    "file": "pmd/73/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0073/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/272/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0272/credits.txt"
+  },
+  {
+    "file": "pmd/454/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0454/AnimData.xml"
+  },
+  {
+    "file": "pmd/127/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0127/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/637/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0637/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/73/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0073/Hurt-Anim.png"
+  },
+  {
+    "file": "classic/back/36.png",
+    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/back/36.png"
+  },
+  {
+    "file": "pmd/454/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0454/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/127/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0127/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/637/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0637/Walk-Anim.png"
+  },
+  {
+    "file": "audio/36.ogg",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/36.ogg"
+  },
+  {
+    "file": "pmd/73/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0073/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/454/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0454/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/127/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0127/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/637/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0637/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/36/AnimData.xml",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0036/AnimData.xml"
+  },
+  {
+    "file": "pmd/73/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0073/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/454/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0454/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/637/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0637/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/127/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0127/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/36/Idle-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0036/Idle-Anim.png"
+  },
+  {
+    "file": "pmd/73/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0073/Normal.png"
+  },
+  {
+    "file": "pmd/454/Shoot-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0454/Shoot-Anim.png"
+  },
+  {
+    "file": "pmd/637/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0637/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/127/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0127/Normal.png"
+  },
+  {
+    "file": "pmd/36/Walk-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0036/Walk-Anim.png"
+  },
+  {
+    "file": "pmd/73/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0073/credits.txt"
+  },
+  {
+    "file": "pmd/454/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0454/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/637/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0637/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/127/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0127/credits.txt"
+  },
+  {
+    "file": "pmd/36/Attack-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0036/Attack-Anim.png"
+  },
+  {
+    "file": "pmd/454/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0454/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/637/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0637/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/36/Hurt-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0036/Hurt-Anim.png"
+  },
+  {
+    "file": "pmd/454/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0454/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/637/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0637/Normal.png"
+  },
+  {
+    "file": "pmd/36/Sleep-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0036/Sleep-Anim.png"
+  },
+  {
+    "file": "pmd/454/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0454/Normal.png"
+  },
+  {
+    "file": "pmd/637/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0637/credits.txt"
+  },
+  {
+    "file": "pmd/36/Charge-Anim.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0036/Charge-Anim.png"
+  },
+  {
+    "file": "pmd/454/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0454/credits.txt"
+  },
+  {
+    "file": "pmd/36/portrait.png",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0036/Normal.png"
+  },
+  {
+    "file": "pmd/36/credits.txt",
+    "source": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0036/credits.txt"
+  },
+  {
+    "file": "trainers/ethan.png",
+    "source": "https://play.pokemonshowdown.com/sprites/trainers/ethan.png"
+  },
+  {
+    "file": "trainers/silver.png",
+    "source": "https://play.pokemonshowdown.com/sprites/trainers/silver.png"
+  },
+  {
+    "file": "trainers/brendan-gen3.png",
+    "source": "https://play.pokemonshowdown.com/sprites/trainers/brendan-gen3.png"
+  },
+  {
+    "file": "trainers/may-gen3.png",
+    "source": "https://play.pokemonshowdown.com/sprites/trainers/may-gen3.png"
+  },
+  {
+    "file": "trainers/dawn.png",
+    "source": "https://play.pokemonshowdown.com/sprites/trainers/dawn.png"
+  },
+  {
+    "file": "trainers/n.png",
+    "source": "https://play.pokemonshowdown.com/sprites/trainers/n.png"
+  },
+  {
+    "file": "trainers/hilbert.png",
+    "source": "https://play.pokemonshowdown.com/sprites/trainers/hilbert.png"
+  },
+  {
+    "file": "trainers/hilda.png",
+    "source": "https://play.pokemonshowdown.com/sprites/trainers/hilda.png"
+  },
+  {
+    "file": "trainers/giovanni-gen3.png",
+    "source": "https://play.pokemonshowdown.com/sprites/trainers/giovanni-gen3.png"
+  },
+  {
+    "file": "trainers/wallace-gen3.png",
+    "source": "https://play.pokemonshowdown.com/sprites/trainers/wallace-gen3.png"
+  },
+  {
+    "file": "trainers/guzma.png",
+    "source": "https://play.pokemonshowdown.com/sprites/trainers/guzma.png"
+  },
+  {
+    "file": "trainers/marnie.png",
+    "source": "https://play.pokemonshowdown.com/sprites/trainers/marnie.png"
+  },
+  {
+    "file": "trainers/nemona-s.png",
+    "source": "https://play.pokemonshowdown.com/sprites/trainers/nemona-s.png"
+  },
+  {
+    "file": "trainers/raihan.png",
+    "source": "https://play.pokemonshowdown.com/sprites/trainers/raihan.png"
+  },
+  {
+    "file": "trainers/lusamine.png",
+    "source": "https://play.pokemonshowdown.com/sprites/trainers/lusamine.png"
+  },
+  {
+    "file": "trainers/ghetsis.png",
+    "source": "https://play.pokemonshowdown.com/sprites/trainers/ghetsis.png"
+  },
+  {
+    "file": "npc/old_man_1.png",
+    "source": "https://raw.githubusercontent.com/pret/pokefirered/master/graphics/object_events/pics/people/old_man_1.png"
+  },
+  {
+    "file": "npc/woman_1.png",
+    "source": "https://raw.githubusercontent.com/pret/pokefirered/master/graphics/object_events/pics/people/woman_1.png"
+  },
+  {
+    "file": "npc/woman_2.png",
+    "source": "https://raw.githubusercontent.com/pret/pokefirered/master/graphics/object_events/pics/people/woman_2.png"
+  },
+  {
+    "file": "npc/beauty.png",
+    "source": "https://raw.githubusercontent.com/pret/pokefirered/master/graphics/object_events/pics/people/beauty.png"
+  },
+  {
+    "file": "npc/black_belt.png",
+    "source": "https://raw.githubusercontent.com/pret/pokefirered/master/graphics/object_events/pics/people/black_belt.png"
+  },
+  {
+    "file": "npc/hiker.png",
+    "source": "https://raw.githubusercontent.com/pret/pokefirered/master/graphics/object_events/pics/people/hiker.png"
+  },
+  {
+    "file": "npc/scientist.png",
+    "source": "https://raw.githubusercontent.com/pret/pokefirered/master/graphics/object_events/pics/people/scientist.png"
+  },
+  {
+    "file": "npc/rocker.png",
+    "source": "https://raw.githubusercontent.com/pret/pokefirered/master/graphics/object_events/pics/people/rocker.png"
+  },
+  {
+    "file": "npc/sailor.png",
+    "source": "https://raw.githubusercontent.com/pret/pokefirered/master/graphics/object_events/pics/people/sailor.png"
+  },
+  {
+    "file": "npc/picnicker.png",
+    "source": "https://raw.githubusercontent.com/pret/pokefirered/master/graphics/object_events/pics/people/picnicker.png"
+  },
+  {
+    "file": "npc/camper.png",
+    "source": "https://raw.githubusercontent.com/pret/pokefirered/master/graphics/object_events/pics/people/camper.png"
+  },
+  {
+    "file": "npc/lorelei.png",
+    "source": "https://raw.githubusercontent.com/pret/pokefirered/master/graphics/object_events/pics/people/lorelei.png"
+  },
+  {
+    "file": "npc/bruno.png",
+    "source": "https://raw.githubusercontent.com/pret/pokefirered/master/graphics/object_events/pics/people/bruno.png"
+  },
+  {
+    "file": "npc/agatha.png",
+    "source": "https://raw.githubusercontent.com/pret/pokefirered/master/graphics/object_events/pics/people/agatha.png"
+  },
+  {
+    "file": "audio/battlegrounds-bgm.mp3",
+    "source": "https://play.pokemonshowdown.com/audio/bw2-kanto-gym-leader.mp3"
+  },
+  {
+    "file": "audio/rival-bgm.mp3",
+    "source": "https://play.pokemonshowdown.com/audio/bw-rival.mp3"
+  },
+  {
+    "file": "audio/tournament-bgm.mp3",
+    "source": "https://play.pokemonshowdown.com/audio/oras-rival.mp3"
+  },
+  {
+    "file": "trainers/jaiden.png",
+    "source": "https://play.pokemonshowdown.com/sprites/trainers/acetrainerf-gen4dp.png"
+  },
+  {
+    "file": "trainers/alpharad.png",
+    "source": "https://play.pokemonshowdown.com/sprites/trainers/volkner.png"
+  },
+  {
+    "file": "trainers/pchal.png",
+    "source": "https://play.pokemonshowdown.com/sprites/trainers/cheren-gen5bw2.png"
+  },
+  {
+    "file": "trainers/wolfey.png",
+    "source": "https://play.pokemonshowdown.com/sprites/trainers/sycamore.png"
+  },
+  {
+    "file": "trainers/theodd1sout.png",
+    "source": "https://play.pokemonshowdown.com/sprites/trainers/lucas.png"
+  },
+  {
+    "file": "trainers/ludwig.png",
+    "source": "https://play.pokemonshowdown.com/sprites/trainers/palmer.png"
+  },
+  {
+    "file": "trainers/smallant.png",
+    "source": "https://play.pokemonshowdown.com/sprites/trainers/youngster-gen4dp.png"
+  },
+  {
+    "file": "trainers/flygonhg.png",
+    "source": "https://play.pokemonshowdown.com/sprites/trainers/calem.png"
   }
 ]
